@@ -1,60 +1,331 @@
 [
-  {
-    "external_id": "rosmarino",
-    "common_name": "Rosmarino",
-    "archetype": "aromatic",
-    "suitable_spaces": ["outdoor"],
-    "light_needs": ["full_sun"],
-    "water_need": "low",
-    "min_temp_c": -10,
-    "wind_tolerance": "high",
-    "toxicity": {"pets": "unknown", "humans": "unknown", "source": null},
-    "verified": false
-  },
-  {
-    "external_id": "lavanda",
-    "common_name": "Lavanda",
-    "archetype": "aromatic",
-    "suitable_spaces": ["outdoor"],
-    "light_needs": ["full_sun"],
-    "water_need": "low",
-    "min_temp_c": -10,
-    "wind_tolerance": "medium",
-    "toxicity": {"pets": "unknown", "humans": "unknown", "source": null},
-    "verified": false
-  },
-  {
-    "external_id": "pothos",
-    "common_name": "Pothos",
-    "archetype": "foliage",
-    "suitable_spaces": ["indoor"],
-    "light_needs": ["shade", "partial_shade"],
-    "water_need": "medium",
-    "min_temp_c": 10,
-    "toxicity": {"pets": "unknown", "humans": "unknown", "source": null},
-    "verified": false
-  },
-  {
-    "external_id": "monstera",
-    "common_name": "Monstera",
-    "archetype": "foliage",
-    "suitable_spaces": ["indoor"],
-    "light_needs": ["partial_shade"],
-    "water_need": "medium",
-    "min_temp_c": 10,
-    "toxicity": {"pets": "unknown", "humans": "unknown", "source": null},
-    "verified": false
-  },
-  {
-    "external_id": "aloe-vera",
-    "common_name": "Aloe vera",
-    "archetype": "succulent",
-    "suitable_spaces": ["indoor", "outdoor"],
-    "light_needs": ["full_sun", "partial_shade"],
-    "water_need": "low",
-    "min_temp_c": 5,
-    "wind_tolerance": "low",
-    "toxicity": {"pets": "unknown", "humans": "unknown", "source": null},
-    "verified": false
-  }
+    {
+        "external_id": "rosmarino",
+        "common_name": "Rosmarino",
+        "archetype": "aromatic",
+        "suitable_spaces": [
+            "outdoor"
+        ],
+        "light_needs": [
+            "full_sun"
+        ],
+        "water_need": "low",
+        "min_temp_c": -10,
+        "wind_tolerance": "high",
+        "toxicity": {
+            "pets": "unknown",
+            "humans": "unknown",
+            "source": null
+        },
+        "verified": false
+    },
+    {
+        "external_id": "lavanda",
+        "common_name": "Lavanda",
+        "archetype": "aromatic",
+        "suitable_spaces": [
+            "outdoor"
+        ],
+        "light_needs": [
+            "full_sun"
+        ],
+        "water_need": "low",
+        "min_temp_c": -10,
+        "wind_tolerance": "medium",
+        "toxicity": {
+            "pets": "unknown",
+            "humans": "unknown",
+            "source": null
+        },
+        "verified": false
+    },
+    {
+        "external_id": "pothos",
+        "common_name": "Pothos",
+        "archetype": "foliage",
+        "suitable_spaces": [
+            "indoor"
+        ],
+        "light_needs": [
+            "shade",
+            "partial_shade"
+        ],
+        "water_need": "medium",
+        "min_temp_c": 10,
+        "toxicity": {
+            "pets": "unknown",
+            "humans": "unknown",
+            "source": null
+        },
+        "verified": false
+    },
+    {
+        "external_id": "monstera",
+        "common_name": "Monstera",
+        "archetype": "foliage",
+        "suitable_spaces": [
+            "indoor"
+        ],
+        "light_needs": [
+            "partial_shade"
+        ],
+        "water_need": "medium",
+        "min_temp_c": 10,
+        "toxicity": {
+            "pets": "unknown",
+            "humans": "unknown",
+            "source": null
+        },
+        "verified": false
+    },
+    {
+        "external_id": "aloe-vera",
+        "common_name": "Aloe vera",
+        "archetype": "succulent",
+        "suitable_spaces": [
+            "indoor",
+            "outdoor"
+        ],
+        "light_needs": [
+            "full_sun",
+            "partial_shade"
+        ],
+        "water_need": "low",
+        "min_temp_c": 5,
+        "wind_tolerance": "low",
+        "toxicity": {
+            "pets": "unknown",
+            "humans": "unknown",
+            "source": null
+        },
+        "verified": false
+    },
+   
+
+
+    {
+        "external_id": "salvia",
+        "common_name": "Salvia",
+        "archetype": "aromatic"
+    },
+    {
+        "external_id": "timo",
+        "common_name": "Timo",
+        "archetype": "aromatic"
+    },
+    {
+        "external_id": "origano",
+        "common_name": "Origano",
+        "archetype": "aromatic"
+    },
+    {
+        "external_id": "basilico",
+        "common_name": "Basilico",
+        "archetype": "aromatic"
+    },
+    {
+        "external_id": "menta",
+        "common_name": "Menta",
+        "archetype": "aromatic"
+    },
+    {
+        "external_id": "prezzemolo",
+        "common_name": "Prezzemolo",
+        "archetype": "aromatic"
+    },
+    {
+        "external_id": "sedum",
+        "common_name": "Sedum",
+        "archetype": "succulent"
+    },
+    {
+        "external_id": "semprevivo",
+        "common_name": "Semprevivo",
+        "archetype": "succulent"
+    },
+    {
+        "external_id": "echeveria",
+        "common_name": "Echeveria",
+        "archetype": "succulent"
+    },
+    {
+        "external_id": "fico-d-india",
+        "common_name": "Fico d'India",
+        "archetype": "succulent"
+    },
+    {
+        "external_id": "geranio",
+        "common_name": "Geranio",
+        "archetype": "flower"
+    },
+    {
+        "external_id": "petunia",
+        "common_name": "Petunia",
+        "archetype": "flower"
+    },
+    {
+        "external_id": "gazania",
+        "common_name": "Gazania",
+        "archetype": "flower"
+    },
+    {
+        "external_id": "verbena",
+        "common_name": "Verbena",
+        "archetype": "flower"
+    },
+    {
+        "external_id": "echinacea",
+        "common_name": "Echinacea",
+        "archetype": "flower"
+    },
+    {
+        "external_id": "margherita",
+        "common_name": "Margherita",
+        "archetype": "flower"
+    },
+    {
+        "external_id": "agapanto",
+        "common_name": "Agapanto",
+        "archetype": "flower"
+    },
+    {
+        "external_id": "orchidea-phalaenopsis",
+        "common_name": "Orchidea (Phalaenopsis)",
+        "archetype": "flower"
+    },
+    {
+        "external_id": "oleandro",
+        "common_name": "Oleandro",
+        "archetype": "shrub"
+    },
+    {
+        "external_id": "ortensia",
+        "common_name": "Ortensia",
+        "archetype": "shrub"
+    },
+    {
+        "external_id": "rosa",
+        "common_name": "Rosa",
+        "archetype": "shrub"
+    },
+    {
+        "external_id": "camelia",
+        "common_name": "Camelia",
+        "archetype": "shrub"
+    },
+    {
+        "external_id": "pittosporo",
+        "common_name": "Pittosporo",
+        "archetype": "shrub"
+    },
+    {
+        "external_id": "alloro",
+        "common_name": "Alloro",
+        "archetype": "shrub"
+    },
+    {
+        "external_id": "ibisco",
+        "common_name": "Ibisco",
+        "archetype": "shrub"
+    },
+    {
+        "external_id": "lantana",
+        "common_name": "Lantana",
+        "archetype": "shrub"
+    },
+    {
+        "external_id": "gelsomino-rincospermo",
+        "common_name": "Gelsomino rincospermo",
+        "archetype": "climber"
+    },
+    {
+        "external_id": "edera",
+        "common_name": "Edera",
+        "archetype": "climber"
+    },
+    {
+        "external_id": "bougainvillea",
+        "common_name": "Bougainvillea",
+        "archetype": "climber"
+    },
+    {
+        "external_id": "limone-in-vaso",
+        "common_name": "Limone in vaso",
+        "archetype": "tree"
+    },
+    {
+        "external_id": "ulivo",
+        "common_name": "Ulivo",
+        "archetype": "tree"
+    },
+    {
+        "external_id": "acero-giapponese",
+        "common_name": "Acero giapponese",
+        "archetype": "tree"
+    },
+    {
+        "external_id": "ficus",
+        "common_name": "Ficus",
+        "archetype": "tree"
+    },
+    {
+        "external_id": "mandarino-cinese",
+        "common_name": "Mandarino cinese",
+        "archetype": "tree"
+    },
+    {
+        "external_id": "hosta",
+        "common_name": "Hosta",
+        "archetype": "foliage"
+    },
+    {
+        "external_id": "felce",
+        "common_name": "Felce",
+        "archetype": "foliage"
+    },
+    {
+        "external_id": "aspidistra",
+        "common_name": "Aspidistra",
+        "archetype": "foliage"
+    },
+    {
+        "external_id": "strelitzia",
+        "common_name": "Strelitzia",
+        "archetype": "foliage"
+    },
+    {
+        "external_id": "coleus",
+        "common_name": "Coleus",
+        "archetype": "foliage"
+    },
+    {
+        "external_id": "sansevieria",
+        "common_name": "Sansevieria",
+        "archetype": "foliage"
+    },
+    {
+        "external_id": "pennisetum",
+        "common_name": "Pennisetum",
+        "archetype": "grass"
+    },
+    {
+        "external_id": "peperoncino",
+        "common_name": "Peperoncino",
+        "archetype": "edible"
+    },
+    {
+        "external_id": "pomodorino",
+        "common_name": "Pomodorino",
+        "archetype": "edible"
+    },
+    {
+        "external_id": "fragola",
+        "common_name": "Fragola",
+        "archetype": "edible"
+    },
+    {
+        "external_id": "cappero",
+        "common_name": "Cappero",
+        "archetype": "edible"
+    }
 ]
