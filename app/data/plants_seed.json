@@ -1,0 +1,60 @@
+[
+  {
+    "external_id": "rosmarino",
+    "common_name": "Rosmarino",
+    "archetype": "aromatic",
+    "suitable_spaces": ["outdoor"],
+    "light_needs": ["full_sun"],
+    "water_need": "low",
+    "min_temp_c": -10,
+    "wind_tolerance": "high",
+    "toxicity": {"pets": "unknown", "humans": "unknown", "source": null},
+    "verified": false
+  },
+  {
+    "external_id": "lavanda",
+    "common_name": "Lavanda",
+    "archetype": "aromatic",
+    "suitable_spaces": ["outdoor"],
+    "light_needs": ["full_sun"],
+    "water_need": "low",
+    "min_temp_c": -10,
+    "wind_tolerance": "medium",
+    "toxicity": {"pets": "unknown", "humans": "unknown", "source": null},
+    "verified": false
+  },
+  {
+    "external_id": "pothos",
+    "common_name": "Pothos",
+    "archetype": "foliage",
+    "suitable_spaces": ["indoor"],
+    "light_needs": ["shade", "partial_shade"],
+    "water_need": "medium",
+    "min_temp_c": 10,
+    "toxicity": {"pets": "unknown", "humans": "unknown", "source": null},
+    "verified": false
+  },
+  {
+    "external_id": "monstera",
+    "common_name": "Monstera",
+    "archetype": "foliage",
+    "suitable_spaces": ["indoor"],
+    "light_needs": ["partial_shade"],
+    "water_need": "medium",
+    "min_temp_c": 10,
+    "toxicity": {"pets": "unknown", "humans": "unknown", "source": null},
+    "verified": false
+  },
+  {
+    "external_id": "aloe-vera",
+    "common_name": "Aloe vera",
+    "archetype": "succulent",
+    "suitable_spaces": ["indoor", "outdoor"],
+    "light_needs": ["full_sun", "partial_shade"],
+    "water_need": "low",
+    "min_temp_c": 5,
+    "wind_tolerance": "low",
+    "toxicity": {"pets": "unknown", "humans": "unknown", "source": null},
+    "verified": false
+  }
+]
