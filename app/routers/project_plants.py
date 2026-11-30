@@ -20,6 +20,7 @@ from app.schemas.project_plant import (
 from app.services.compatibility import evaluate
 from app.services.plants import to_plant_out
 from app.services.projects import get_owned_project
+from app.services.care import sync_watering_reminder
 
 router = APIRouter(prefix="/projects/{project_id}", tags=["project-plants"])
 
@@ -106,6 +107,9 @@ def update_project_plant(
         changes["watering_interval_days"] = None
     for field, value in changes.items():
         setattr(item, field, value)
+    if "watering_interval_days" in changes or "status" in changes:
+        db.flush()
+        sync_watering_reminder(db, item)
     db.commit()
     db.refresh(item)
     return _to_out(item, project)

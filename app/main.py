@@ -4,7 +4,7 @@ from sqlalchemy import text
 
 from app.core.config import settings
 from app.db.session import engine
-from app.routers import auth, plants, project_plants, projects
+from app.routers import auth, care_events, plants, project_plants, projects, reminders
 
 app = FastAPI(title="GreenPlan API")
 
@@ -20,6 +20,8 @@ app.include_router(auth.router)
 app.include_router(projects.router)
 app.include_router(plants.router)
 app.include_router(project_plants.router)
+app.include_router(care_events.router)
+app.include_router(reminders.router)
 
 
 @app.get("/health")
