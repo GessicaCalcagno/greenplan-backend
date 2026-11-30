@@ -13,9 +13,9 @@
         "min_temp_c": -10,
         "wind_tolerance": "high",
         "toxicity": {
-            "pets": "unknown",
+            "pets": "non_toxic",
             "humans": "unknown",
-            "source": null
+            "source": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/rosemary"
         },
         "verified": false
     },
@@ -30,12 +30,12 @@
             "full_sun"
         ],
         "water_need": "low",
-        "min_temp_c": -10,
+        "min_temp_c": -15,
         "wind_tolerance": "medium",
         "toxicity": {
-            "pets": "unknown",
+            "pets": "toxic",
             "humans": "unknown",
-            "source": null
+            "source": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lavender"
         },
         "verified": false
     },
@@ -47,15 +47,15 @@
             "indoor"
         ],
         "light_needs": [
-            "shade",
             "partial_shade"
         ],
         "water_need": "medium",
         "min_temp_c": 10,
+        "wind_tolerance": null,
         "toxicity": {
-            "pets": "unknown",
+            "pets": "toxic",
             "humans": "unknown",
-            "source": null
+            "source": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/golden-pothos"
         },
         "verified": false
     },
@@ -71,6 +71,88 @@
         ],
         "water_need": "medium",
         "min_temp_c": 10,
+        "wind_tolerance": null,
+        "toxicity": {
+            "pets": "toxic",
+            "humans": "unknown",
+            "source": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/swiss-cheese-plant"
+        },
+        "verified": false
+    },
+    {
+        "external_id": "aloe-vera",
+        "common_name": "Aloe vera",
+        "archetype": "succulent",
+        "suitable_spaces": [
+            "indoor",
+            "outdoor"
+        ],
+        "light_needs": [
+            "full_sun"
+        ],
+        "water_need": "low",
+        "min_temp_c": 5,
+        "wind_tolerance": "low",
+        "toxicity": {
+            "pets": "toxic",
+            "humans": "unknown",
+            "source": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/true-aloe"
+        },
+        "verified": false
+    },
+    {
+        "external_id": "salvia",
+        "common_name": "Salvia",
+        "archetype": "aromatic",
+        "suitable_spaces": [
+            "outdoor"
+        ],
+        "light_needs": [
+            "full_sun"
+        ],
+        "water_need": "low",
+        "min_temp_c": -15,
+        "wind_tolerance": "medium",
+        "toxicity": {
+            "pets": "non_toxic",
+            "humans": "unknown",
+            "source": "https://www.aspca.org/node/49541"
+        },
+        "verified": false
+    },
+    {
+        "external_id": "timo",
+        "common_name": "Timo",
+        "archetype": "aromatic",
+        "suitable_spaces": [
+            "outdoor"
+        ],
+        "light_needs": [
+            "full_sun"
+        ],
+        "water_need": "low",
+        "min_temp_c": -15,
+        "wind_tolerance": "medium",
+        "toxicity": {
+            "pets": "non_toxic",
+            "humans": "unknown",
+            "source": null
+        },
+        "verified": false
+    },
+    {
+        "external_id": "origano",
+        "common_name": "Origano",
+        "archetype": "aromatic",
+        "suitable_spaces": [
+            "outdoor"
+        ],
+        "light_needs": [
+            "full_sun"
+        ],
+        "water_need": "low",
+        "min_temp_c": -15,
+        "wind_tolerance": "medium",
         "toxicity": {
             "pets": "unknown",
             "humans": "unknown",
@@ -79,8 +161,111 @@
         "verified": false
     },
     {
-        "external_id": "aloe-vera",
-        "common_name": "Aloe vera",
+        "external_id": "basilico",
+        "common_name": "Basilico",
+        "archetype": "aromatic",
+        "suitable_spaces": [
+            "indoor",
+            "outdoor"
+        ],
+        "light_needs": [
+            "full_sun"
+        ],
+        "water_need": "medium",
+        "min_temp_c": 5,
+        "wind_tolerance": "low",
+        "toxicity": {
+            "pets": "non_toxic",
+            "humans": "unknown",
+            "source": "https://www.aspca.org/node/49516"
+        },
+        "verified": false
+    },
+    {
+        "external_id": "menta",
+        "common_name": "Menta",
+        "archetype": "aromatic",
+        "suitable_spaces": [
+            "outdoor"
+        ],
+        "light_needs": [
+            "full_sun",
+            "partial_shade"
+        ],
+        "water_need": "high",
+        "min_temp_c": -15,
+        "wind_tolerance": "medium",
+        "toxicity": {
+            "pets": "toxic",
+            "humans": "unknown",
+            "source": null
+        },
+        "verified": false
+    },
+    {
+        "external_id": "prezzemolo",
+        "common_name": "Prezzemolo",
+        "archetype": "aromatic",
+        "suitable_spaces": [
+            "outdoor"
+        ],
+        "light_needs": [
+            "full_sun",
+            "partial_shade"
+        ],
+        "water_need": "medium",
+        "min_temp_c": -10,
+        "wind_tolerance": "low",
+        "toxicity": {
+            "pets": "toxic",
+            "humans": "unknown",
+            "source": null
+        },
+        "verified": false
+    },
+    {
+        "external_id": "sedum",
+        "common_name": "Sedum",
+        "archetype": "succulent",
+        "suitable_spaces": [
+            "outdoor"
+        ],
+        "light_needs": [
+            "full_sun"
+        ],
+        "water_need": "low",
+        "min_temp_c": -15,
+        "wind_tolerance": "medium",
+        "toxicity": {
+            "pets": "unknown",
+            "humans": "unknown",
+            "source": null
+        },
+        "verified": false
+    },
+    {
+        "external_id": "semprevivo",
+        "common_name": "Semprevivo",
+        "archetype": "succulent",
+        "suitable_spaces": [
+            "outdoor"
+        ],
+        "light_needs": [
+            "full_sun"
+        ],
+        "water_need": "low",
+        "min_temp_c": -20,
+        "wind_tolerance": "high",
+        "toxicity": {
+            "pets": "unknown",
+            "humans": "unknown",
+            "source": null
+        },
+        "verified": false
+    },
+    {
+        "external_id": "echeveria",
+        "common_name": "Echeveria",
         "archetype": "succulent",
         "suitable_spaces": [
             "indoor",
@@ -94,238 +279,755 @@
         "min_temp_c": 5,
         "wind_tolerance": "low",
         "toxicity": {
+            "pets": "non_toxic",
+            "humans": "unknown",
+            "source": null
+        },
+        "verified": false
+    },
+    {
+        "external_id": "fico-d-india",
+        "common_name": "Fico d'India",
+        "archetype": "succulent",
+        "suitable_spaces": [
+            "outdoor"
+        ],
+        "light_needs": [
+            "full_sun"
+        ],
+        "water_need": "low",
+        "min_temp_c": -5,
+        "wind_tolerance": "high",
+        "toxicity": {
             "pets": "unknown",
             "humans": "unknown",
             "source": null
         },
         "verified": false
     },
-   
-
-
-    {
-        "external_id": "salvia",
-        "common_name": "Salvia",
-        "archetype": "aromatic"
-    },
-    {
-        "external_id": "timo",
-        "common_name": "Timo",
-        "archetype": "aromatic"
-    },
-    {
-        "external_id": "origano",
-        "common_name": "Origano",
-        "archetype": "aromatic"
-    },
-    {
-        "external_id": "basilico",
-        "common_name": "Basilico",
-        "archetype": "aromatic"
-    },
-    {
-        "external_id": "menta",
-        "common_name": "Menta",
-        "archetype": "aromatic"
-    },
-    {
-        "external_id": "prezzemolo",
-        "common_name": "Prezzemolo",
-        "archetype": "aromatic"
-    },
-    {
-        "external_id": "sedum",
-        "common_name": "Sedum",
-        "archetype": "succulent"
-    },
-    {
-        "external_id": "semprevivo",
-        "common_name": "Semprevivo",
-        "archetype": "succulent"
-    },
-    {
-        "external_id": "echeveria",
-        "common_name": "Echeveria",
-        "archetype": "succulent"
-    },
-    {
-        "external_id": "fico-d-india",
-        "common_name": "Fico d'India",
-        "archetype": "succulent"
-    },
     {
         "external_id": "geranio",
         "common_name": "Geranio",
-        "archetype": "flower"
+        "archetype": "flower",
+        "suitable_spaces": [
+            "indoor",
+            "outdoor"
+        ],
+        "light_needs": [
+            "full_sun",
+            "partial_shade"
+        ],
+        "water_need": "medium",
+        "min_temp_c": 1,
+        "wind_tolerance": "medium",
+        "toxicity": {
+            "pets": "toxic",
+            "humans": "unknown",
+            "source": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/geranium"
+        },
+        "verified": false
     },
     {
         "external_id": "petunia",
         "common_name": "Petunia",
-        "archetype": "flower"
+        "archetype": "flower",
+        "suitable_spaces": [
+            "outdoor"
+        ],
+        "light_needs": [
+            "full_sun"
+        ],
+        "water_need": "medium",
+        "min_temp_c": 1,
+        "wind_tolerance": "low",
+        "toxicity": {
+            "pets": "non_toxic",
+            "humans": "unknown",
+            "source": null
+        },
+        "verified": false
     },
     {
         "external_id": "gazania",
         "common_name": "Gazania",
-        "archetype": "flower"
+        "archetype": "flower",
+        "suitable_spaces": [
+            "outdoor"
+        ],
+        "light_needs": [
+            "full_sun"
+        ],
+        "water_need": "low",
+        "min_temp_c": -5,
+        "wind_tolerance": "medium",
+        "toxicity": {
+            "pets": "unknown",
+            "humans": "unknown",
+            "source": null
+        },
+        "verified": false
     },
     {
         "external_id": "verbena",
         "common_name": "Verbena",
-        "archetype": "flower"
+        "archetype": "flower",
+        "suitable_spaces": [
+            "outdoor"
+        ],
+        "light_needs": [
+            "full_sun"
+        ],
+        "water_need": "medium",
+        "min_temp_c": -5,
+        "wind_tolerance": "medium",
+        "toxicity": {
+            "pets": "unknown",
+            "humans": "unknown",
+            "source": null
+        },
+        "verified": false
     },
     {
         "external_id": "echinacea",
         "common_name": "Echinacea",
-        "archetype": "flower"
+        "archetype": "flower",
+        "suitable_spaces": [
+            "outdoor"
+        ],
+        "light_needs": [
+            "full_sun"
+        ],
+        "water_need": "medium",
+        "min_temp_c": -20,
+        "wind_tolerance": "medium",
+        "toxicity": {
+            "pets": "non_toxic",
+            "humans": "unknown",
+            "source": null
+        },
+        "verified": false
     },
     {
         "external_id": "margherita",
         "common_name": "Margherita",
-        "archetype": "flower"
+        "archetype": "flower",
+        "suitable_spaces": [
+            "outdoor"
+        ],
+        "light_needs": [
+            "full_sun",
+            "partial_shade"
+        ],
+        "water_need": "medium",
+        "min_temp_c": -15,
+        "wind_tolerance": "medium",
+        "toxicity": {
+            "pets": "toxic",
+            "humans": "unknown",
+            "source": null
+        },
+        "verified": false
     },
     {
         "external_id": "agapanto",
         "common_name": "Agapanto",
-        "archetype": "flower"
+        "archetype": "flower",
+        "suitable_spaces": [
+            "outdoor"
+        ],
+        "light_needs": [
+            "full_sun"
+        ],
+        "water_need": "medium",
+        "min_temp_c": -5,
+        "wind_tolerance": "medium",
+        "toxicity": {
+            "pets": "toxic",
+            "humans": "unknown",
+            "source": null
+        },
+        "verified": false
     },
     {
         "external_id": "orchidea-phalaenopsis",
         "common_name": "Orchidea (Phalaenopsis)",
-        "archetype": "flower"
+        "archetype": "flower",
+        "suitable_spaces": [
+            "indoor"
+        ],
+        "light_needs": [
+            "partial_shade"
+        ],
+        "water_need": "medium",
+        "min_temp_c": 15,
+        "wind_tolerance": null,
+        "toxicity": {
+            "pets": "non_toxic",
+            "humans": "unknown",
+            "source": "https://www.aspca.org/node/5240"
+        },
+        "verified": false
     },
     {
         "external_id": "oleandro",
         "common_name": "Oleandro",
-        "archetype": "shrub"
+        "archetype": "shrub",
+        "suitable_spaces": [
+            "outdoor"
+        ],
+        "light_needs": [
+            "full_sun"
+        ],
+        "water_need": "medium",
+        "min_temp_c": -5,
+        "wind_tolerance": "high",
+        "toxicity": {
+            "pets": "toxic",
+            "humans": "toxic",
+            "source": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/oleander ; https://www.rhs.org.uk/plants/98456/nerium-oleander/details"
+        },
+        "verified": false
     },
     {
         "external_id": "ortensia",
         "common_name": "Ortensia",
-        "archetype": "shrub"
+        "archetype": "shrub",
+        "suitable_spaces": [
+            "outdoor"
+        ],
+        "light_needs": [
+            "full_sun",
+            "partial_shade"
+        ],
+        "water_need": "high",
+        "min_temp_c": -15,
+        "wind_tolerance": "low",
+        "toxicity": {
+            "pets": "toxic",
+            "humans": "unknown",
+            "source": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hydrangea"
+        },
+        "verified": false
     },
     {
         "external_id": "rosa",
         "common_name": "Rosa",
-        "archetype": "shrub"
+        "archetype": "shrub",
+        "suitable_spaces": [
+            "outdoor"
+        ],
+        "light_needs": [
+            "full_sun"
+        ],
+        "water_need": "medium",
+        "min_temp_c": -15,
+        "wind_tolerance": "medium",
+        "toxicity": {
+            "pets": "non_toxic",
+            "humans": "unknown",
+            "source": null
+        },
+        "verified": false
     },
     {
         "external_id": "camelia",
         "common_name": "Camelia",
-        "archetype": "shrub"
+        "archetype": "shrub",
+        "suitable_spaces": [
+            "outdoor"
+        ],
+        "light_needs": [
+            "partial_shade"
+        ],
+        "water_need": "medium",
+        "min_temp_c": -10,
+        "wind_tolerance": "low",
+        "toxicity": {
+            "pets": "non_toxic",
+            "humans": "unknown",
+            "source": null
+        },
+        "verified": false
     },
     {
         "external_id": "pittosporo",
         "common_name": "Pittosporo",
-        "archetype": "shrub"
+        "archetype": "shrub",
+        "suitable_spaces": [
+            "outdoor"
+        ],
+        "light_needs": [
+            "full_sun",
+            "partial_shade"
+        ],
+        "water_need": "medium",
+        "min_temp_c": -5,
+        "wind_tolerance": "high",
+        "toxicity": {
+            "pets": "unknown",
+            "humans": "unknown",
+            "source": null
+        },
+        "verified": false
     },
     {
         "external_id": "alloro",
         "common_name": "Alloro",
-        "archetype": "shrub"
+        "archetype": "shrub",
+        "suitable_spaces": [
+            "outdoor"
+        ],
+        "light_needs": [
+            "full_sun",
+            "partial_shade"
+        ],
+        "water_need": "low",
+        "min_temp_c": -10,
+        "wind_tolerance": "medium",
+        "toxicity": {
+            "pets": "toxic",
+            "humans": "unknown",
+            "source": null
+        },
+        "verified": false
     },
     {
         "external_id": "ibisco",
         "common_name": "Ibisco",
-        "archetype": "shrub"
+        "archetype": "shrub",
+        "suitable_spaces": [
+            "outdoor"
+        ],
+        "light_needs": [
+            "full_sun"
+        ],
+        "water_need": "medium",
+        "min_temp_c": -20,
+        "wind_tolerance": "medium",
+        "toxicity": {
+            "pets": "toxic",
+            "humans": "unknown",
+            "source": null
+        },
+        "verified": false
     },
     {
         "external_id": "lantana",
         "common_name": "Lantana",
-        "archetype": "shrub"
+        "archetype": "shrub",
+        "suitable_spaces": [
+            "outdoor"
+        ],
+        "light_needs": [
+            "full_sun"
+        ],
+        "water_need": "low",
+        "min_temp_c": -5,
+        "wind_tolerance": "medium",
+        "toxicity": {
+            "pets": "toxic",
+            "humans": "unknown",
+            "source": null
+        },
+        "verified": false
     },
     {
         "external_id": "gelsomino-rincospermo",
         "common_name": "Gelsomino rincospermo",
-        "archetype": "climber"
+        "archetype": "climber",
+        "suitable_spaces": [
+            "outdoor"
+        ],
+        "light_needs": [
+            "full_sun",
+            "partial_shade"
+        ],
+        "water_need": "medium",
+        "min_temp_c": -5,
+        "wind_tolerance": "medium",
+        "toxicity": {
+            "pets": "unknown",
+            "humans": "unknown",
+            "source": null
+        },
+        "verified": false
     },
     {
         "external_id": "edera",
         "common_name": "Edera",
-        "archetype": "climber"
+        "archetype": "climber",
+        "suitable_spaces": [
+            "outdoor"
+        ],
+        "light_needs": [
+            "shade",
+            "partial_shade"
+        ],
+        "water_need": "medium",
+        "min_temp_c": -15,
+        "wind_tolerance": "high",
+        "toxicity": {
+            "pets": "toxic",
+            "humans": "unknown",
+            "source": null
+        },
+        "verified": false
     },
     {
         "external_id": "bougainvillea",
         "common_name": "Bougainvillea",
-        "archetype": "climber"
+        "archetype": "climber",
+        "suitable_spaces": [
+            "outdoor"
+        ],
+        "light_needs": [
+            "full_sun"
+        ],
+        "water_need": "low",
+        "min_temp_c": 3,
+        "wind_tolerance": "low",
+        "toxicity": {
+            "pets": "unknown",
+            "humans": "unknown",
+            "source": null
+        },
+        "verified": false
     },
     {
         "external_id": "limone-in-vaso",
         "common_name": "Limone in vaso",
-        "archetype": "tree"
+        "archetype": "tree",
+        "suitable_spaces": [
+            "indoor",
+            "outdoor"
+        ],
+        "light_needs": [
+            "full_sun"
+        ],
+        "water_need": "medium",
+        "min_temp_c": 1,
+        "wind_tolerance": "medium",
+        "toxicity": {
+            "pets": "toxic",
+            "humans": "unknown",
+            "source": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/lemon"
+        },
+        "verified": false
     },
     {
         "external_id": "ulivo",
         "common_name": "Ulivo",
-        "archetype": "tree"
+        "archetype": "tree",
+        "suitable_spaces": [
+            "outdoor"
+        ],
+        "light_needs": [
+            "full_sun"
+        ],
+        "water_need": "low",
+        "min_temp_c": -8,
+        "wind_tolerance": "high",
+        "toxicity": {
+            "pets": "non_toxic",
+            "humans": "unknown",
+            "source": null
+        },
+        "verified": false
     },
     {
         "external_id": "acero-giapponese",
         "common_name": "Acero giapponese",
-        "archetype": "tree"
+        "archetype": "tree",
+        "suitable_spaces": [
+            "outdoor"
+        ],
+        "light_needs": [
+            "partial_shade"
+        ],
+        "water_need": "medium",
+        "min_temp_c": -15,
+        "wind_tolerance": "low",
+        "toxicity": {
+            "pets": "non_toxic",
+            "humans": "unknown",
+            "source": null
+        },
+        "verified": false
     },
     {
         "external_id": "ficus",
         "common_name": "Ficus",
-        "archetype": "tree"
+        "archetype": "tree",
+        "suitable_spaces": [
+            "indoor",
+            "outdoor"
+        ],
+        "light_needs": [
+            "full_sun",
+            "partial_shade"
+        ],
+        "water_need": "medium",
+        "min_temp_c": 5,
+        "wind_tolerance": "low",
+        "toxicity": {
+            "pets": "toxic",
+            "humans": "unknown",
+            "source": "https://www.aspca.org/node/5512"
+        },
+        "verified": false
     },
     {
         "external_id": "mandarino-cinese",
         "common_name": "Mandarino cinese",
-        "archetype": "tree"
+        "archetype": "tree",
+        "suitable_spaces": [
+            "indoor",
+            "outdoor"
+        ],
+        "light_needs": [
+            "full_sun"
+        ],
+        "water_need": "medium",
+        "min_temp_c": -2,
+        "wind_tolerance": "low",
+        "toxicity": {
+            "pets": "toxic",
+            "humans": "unknown",
+            "source": null
+        },
+        "verified": false
     },
     {
         "external_id": "hosta",
         "common_name": "Hosta",
-        "archetype": "foliage"
+        "archetype": "foliage",
+        "suitable_spaces": [
+            "outdoor"
+        ],
+        "light_needs": [
+            "shade",
+            "partial_shade"
+        ],
+        "water_need": "high",
+        "min_temp_c": -20,
+        "wind_tolerance": "low",
+        "toxicity": {
+            "pets": "toxic",
+            "humans": "unknown",
+            "source": null
+        },
+        "verified": false
     },
     {
         "external_id": "felce",
         "common_name": "Felce",
-        "archetype": "foliage"
+        "archetype": "foliage",
+        "suitable_spaces": [
+            "indoor",
+            "outdoor"
+        ],
+        "light_needs": [
+            "shade",
+            "partial_shade"
+        ],
+        "water_need": "high",
+        "min_temp_c": 10,
+        "wind_tolerance": "low",
+        "toxicity": {
+            "pets": "non_toxic",
+            "humans": "unknown",
+            "source": null
+        },
+        "verified": false
     },
     {
         "external_id": "aspidistra",
         "common_name": "Aspidistra",
-        "archetype": "foliage"
+        "archetype": "foliage",
+        "suitable_spaces": [
+            "indoor",
+            "outdoor"
+        ],
+        "light_needs": [
+            "shade",
+            "partial_shade"
+        ],
+        "water_need": "low",
+        "min_temp_c": -5,
+        "wind_tolerance": "low",
+        "toxicity": {
+            "pets": "non_toxic",
+            "humans": "unknown",
+            "source": null
+        },
+        "verified": false
     },
     {
         "external_id": "strelitzia",
         "common_name": "Strelitzia",
-        "archetype": "foliage"
+        "archetype": "foliage",
+        "suitable_spaces": [
+            "indoor",
+            "outdoor"
+        ],
+        "light_needs": [
+            "full_sun",
+            "partial_shade"
+        ],
+        "water_need": "medium",
+        "min_temp_c": 10,
+        "wind_tolerance": "medium",
+        "toxicity": {
+            "pets": "toxic",
+            "humans": "unknown",
+            "source": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bird-paradise-flower"
+        },
+        "verified": false
     },
     {
         "external_id": "coleus",
         "common_name": "Coleus",
-        "archetype": "foliage"
+        "archetype": "foliage",
+        "suitable_spaces": [
+            "indoor",
+            "outdoor"
+        ],
+        "light_needs": [
+            "partial_shade",
+            "full_sun"
+        ],
+        "water_need": "medium",
+        "min_temp_c": 5,
+        "wind_tolerance": "low",
+        "toxicity": {
+            "pets": "toxic",
+            "humans": "unknown",
+            "source": null
+        },
+        "verified": false
     },
     {
         "external_id": "sansevieria",
         "common_name": "Sansevieria",
-        "archetype": "foliage"
+        "archetype": "foliage",
+        "suitable_spaces": [
+            "indoor",
+            "outdoor"
+        ],
+        "light_needs": [
+            "full_sun",
+            "partial_shade"
+        ],
+        "water_need": "low",
+        "min_temp_c": 5,
+        "wind_tolerance": "low",
+        "toxicity": {
+            "pets": "toxic",
+            "humans": "unknown",
+            "source": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/snake-plant"
+        },
+        "verified": false
     },
     {
         "external_id": "pennisetum",
         "common_name": "Pennisetum",
-        "archetype": "grass"
+        "archetype": "grass",
+        "suitable_spaces": [
+            "outdoor"
+        ],
+        "light_needs": [
+            "full_sun"
+        ],
+        "water_need": "low",
+        "min_temp_c": -15,
+        "wind_tolerance": "high",
+        "toxicity": {
+            "pets": "unknown",
+            "humans": "unknown",
+            "source": null
+        },
+        "verified": false
     },
     {
         "external_id": "peperoncino",
         "common_name": "Peperoncino",
-        "archetype": "edible"
+        "archetype": "edible",
+        "suitable_spaces": [
+            "indoor",
+            "outdoor"
+        ],
+        "light_needs": [
+            "full_sun"
+        ],
+        "water_need": "medium",
+        "min_temp_c": 5,
+        "wind_tolerance": "low",
+        "toxicity": {
+            "pets": "unknown",
+            "humans": "unknown",
+            "source": null
+        },
+        "verified": false
     },
     {
         "external_id": "pomodorino",
         "common_name": "Pomodorino",
-        "archetype": "edible"
+        "archetype": "edible",
+        "suitable_spaces": [
+            "outdoor"
+        ],
+        "light_needs": [
+            "full_sun"
+        ],
+        "water_need": "high",
+        "min_temp_c": 5,
+        "wind_tolerance": "low",
+        "toxicity": {
+            "pets": "toxic",
+            "humans": "unknown",
+            "source": null
+        },
+        "verified": false
     },
     {
         "external_id": "fragola",
         "common_name": "Fragola",
-        "archetype": "edible"
+        "archetype": "edible",
+        "suitable_spaces": [
+            "outdoor"
+        ],
+        "light_needs": [
+            "full_sun",
+            "partial_shade"
+        ],
+        "water_need": "medium",
+        "min_temp_c": -15,
+        "wind_tolerance": "low",
+        "toxicity": {
+            "pets": "unknown",
+            "humans": "unknown",
+            "source": null
+        },
+        "verified": false
     },
     {
         "external_id": "cappero",
         "common_name": "Cappero",
-        "archetype": "edible"
+        "archetype": "edible",
+        "suitable_spaces": [
+            "outdoor"
+        ],
+        "light_needs": [
+            "full_sun"
+        ],
+        "water_need": "low",
+        "min_temp_c": -5,
+        "wind_tolerance": "high",
+        "toxicity": {
+            "pets": "unknown",
+            "humans": "unknown",
+            "source": null
+        },
+        "verified": false
     }
 ]
