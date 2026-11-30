@@ -9,22 +9,10 @@ from app.db.session import get_db
 from app.models.plant import Plant
 from app.models.user import User
 from app.schemas.plant import Archetype, PlantOut
+from app.services.plants import to_plant_out
 from app.services.projects import get_owned_project
 
 router = APIRouter(prefix="/plants", tags=["plants"])
-
-
-def _show_pets(db: Session, user: User, project_id: uuid.UUID | None) -> bool:
-    if project_id is None:
-        return False
-    return get_owned_project(db, user, project_id).has_pets
-
-
-def _to_out(plant: Plant, show_pets: bool) -> PlantOut:
-    out = PlantOut.model_validate(plant)
-    if out.toxicity:
-        out.toxicity = {k: v for k, v in out.toxicity.items() if k != "pets" or show_pets}
-    return out
 
 
 @router.get("", response_model=list[PlantOut])
@@ -36,7 +24,7 @@ def list_plants(
     db: Session = Depends(get_db),
     user: User = Depends(get_current_user),
 ):
-    show_pets = _show_pets(db, user, project_id)
+    project = get_owned_project(db, user, project_id) if project_id else None
     stmt = select(Plant)
     if query:
         stmt = stmt.where(
@@ -48,7 +36,7 @@ def list_plants(
     if archetype:
         stmt = stmt.where(Plant.archetype == archetype)
     plants = db.scalars(stmt.order_by(Plant.common_name).limit(limit)).all()
-    return [_to_out(p, show_pets) for p in plants]
+    return [to_plant_out(p, project) for p in plants]
 
 
 @router.get("/{plant_id}", response_model=PlantOut)
@@ -58,8 +46,8 @@ def get_plant(
     db: Session = Depends(get_db),
     user: User = Depends(get_current_user),
 ):
-    show_pets = _show_pets(db, user, project_id)
+    project = get_owned_project(db, user, project_id) if project_id else None
     plant = db.get(Plant, plant_id)
     if plant is None:
         raise HTTPException(status_code=404, detail="Pianta non trovata")
-    return _to_out(plant, show_pets)
+    return to_plant_out(plant, project)

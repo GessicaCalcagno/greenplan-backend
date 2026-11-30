@@ -4,6 +4,8 @@ from typing import Literal
 
 from pydantic import BaseModel, ConfigDict
 
+from app.schemas.compatibility import CompatibilityOut
+
 Archetype = Literal[
     "aromatic", "succulent", "flower", "shrub", "climber", "tree", "foliage", "grass", "edible"
 ]
@@ -27,3 +29,4 @@ class PlantOut(BaseModel):
     care_data: dict | None
     image_url: str | None
     verified: bool
+    compatibility: CompatibilityOut | None = None
