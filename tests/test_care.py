@@ -290,3 +290,41 @@ def test_deleting_project_cascades_diary_and_reminders(client):
     client.delete(f"/projects/{project_id}", headers=headers)
     assert count(CareEvent) == 0
     assert count(Reminder) == 0
+
+
+
+# --- date senza fuso orario ---
+
+def test_done_at_without_timezone_rejected(client):
+    headers, project_id, pp = setup(client)
+    res = water(client, headers, project_id, pp, done_at="2026-12-01T10:30")
+    assert res.status_code == 422
+
+
+def test_done_at_with_offset_is_accepted_and_correct(client):
+    headers, project_id, pp = setup(client)
+    local = datetime.now(timezone(timedelta(hours=1))).replace(microsecond=0) - timedelta(hours=1)
+    res = water(client, headers, project_id, pp, done_at=local.isoformat())
+    assert res.status_code < 300
+    assert close(parse(res.json()["done_at"]), local)
+
+
+def test_reminder_without_timezone_rejected(client):
+    headers, project_id, pp = setup(client)
+    payload = reminder_payload(pp, due_date="2026-12-01T10:30")
+    assert client.post("/reminders", json=payload, headers=headers).status_code == 422
+
+
+def test_reminder_with_offset_is_accepted_and_correct(client):
+    headers, project_id, pp = setup(client)
+    due = datetime.now(timezone(timedelta(hours=1))).replace(microsecond=0) + timedelta(days=2)
+    res = client.post("/reminders", json=reminder_payload(pp, due_date=due.isoformat()), headers=headers)
+    assert res.status_code < 300
+    assert close(parse(res.json()["due_date"]), due)
+
+
+def test_reminder_update_without_timezone_rejected(client):
+    headers, project_id, pp = setup(client)
+    reminder = client.post("/reminders", json=reminder_payload(pp), headers=headers).json()
+    res = client.patch(f"/reminders/{reminder['id']}", json={"due_date": "2026-12-01T10:30"}, headers=headers)
+    assert res.status_code == 422

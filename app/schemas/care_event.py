@@ -1,14 +1,14 @@
 import uuid
 from datetime import datetime
 
-from pydantic import BaseModel, ConfigDict, Field
+from pydantic import AwareDatetime, BaseModel, ConfigDict, Field
 
 from app.schemas.reminder import ActivityType, ReminderOut
 
 
 class CareEventCreate(BaseModel):
     activity_type: ActivityType
-    done_at: datetime | None = None
+    done_at: AwareDatetime | None = None
     note: str | None = Field(default=None, max_length=1000)
 
 
