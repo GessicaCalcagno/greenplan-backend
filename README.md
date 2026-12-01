@@ -15,7 +15,7 @@ Python 3.11+, FastAPI, SQLAlchemy 2, Alembic, PostgreSQL, Pydantic, JWT (PyJWT),
 ## Installazione
 
 ```bash
-git clone https://github.com/TUO_USERNAME/greenplan-backend.git
+git clone https://github.com/GessicaCalcagno/greenplan-backend.git
 cd greenplan-backend
 
 python3 -m venv .venv
@@ -109,7 +109,7 @@ I test usano il database `greenplan_test` e lo ricreano a ogni prova.
 | `python -m scripts.seed_plants` | carica o aggiorna le specie da `app/data/plants_seed.json` |
 | `pip freeze > requirements.txt` | aggiorna l'elenco delle librerie |
 | `sudo service postgresql start` | avvia PostgreSQL in WSL |
-  `alembic upgrade head && alembic check` | Controlla che non manchino migrazioni (da lanciare dopo ogni modifica ai modelli)|
+| `alembic upgrade head && alembic check` | Controlla che non manchino migrazioni (da lanciare dopo ogni modifica ai modelli)|
 
 ## Struttura
 
@@ -165,7 +165,7 @@ Le **6 zone climatiche** sono alpina, padana, appenninica, adriatica, ligure-tir
 
 ## Nota sui dati delle piante
 
-Il catalogo parte da 50 specie curate, tutte con `verified = false` finché i dati non sono controllati su fonti verificabili. Dove un dato manca, la regola viene saltata e la risposta lo segnala (`missing_data`). L'irrigazione è solo una guida indicativa: l'intervallo lo sceglie sempre l'utente.
+Il catalogo contiene 50 specie. Per 15 di esse (quelle della demo) luce, temperatura minima e tossicità per cani e gatti vengono da fonti pubbliche: [ASPCA](https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants) per la tossicità e [RHS](https://www.rhs.org.uk/plants) per luce e rusticità (la temperatura minima è il limite inferiore della classe di rusticità RHS). Il fabbisogno d'acqua e la tolleranza al vento sono stime. Per le altre 35 specie tutti i valori sono stime. Tutte le voci restano con `verified = false` finché non vengono controllate a mano. Dove un dato manca, la regola viene saltata e la risposta lo segnala (`missing_data`). L'irrigazione è solo una guida indicativa: l'intervallo lo sceglie sempre l'utente.
 
 ## Fuori dal MVP
 
