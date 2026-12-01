@@ -109,6 +109,7 @@ I test usano il database `greenplan_test` e lo ricreano a ogni prova.
 | `python -m scripts.seed_plants` | carica o aggiorna le specie da `app/data/plants_seed.json` |
 | `pip freeze > requirements.txt` | aggiorna l'elenco delle librerie |
 | `sudo service postgresql start` | avvia PostgreSQL in WSL |
+  `alembic upgrade head && alembic check` | Controlla che non manchino migrazioni (da lanciare dopo ogni modifica ai modelli)|
 
 ## Struttura
 
