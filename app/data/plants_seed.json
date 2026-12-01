@@ -17,7 +17,7 @@
       "humans": "unknown",
       "source": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/rosemary"
     },
-    "verified": false,
+    "verified": true,
     "scientific_name": "Salvia rosmarinus",
     "care_data": {
       "soil": "Terreno molto drenante e sabbioso, anche povero.",
@@ -45,7 +45,7 @@
       "humans": "unknown",
       "source": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lavender"
     },
-    "verified": false,
+    "verified": true,
     "scientific_name": "Lavandula angustifolia",
     "care_data": {
       "soil": "Terreno drenante, sabbioso e povero, meglio se leggermente calcareo.",
@@ -73,7 +73,7 @@
       "humans": "unknown",
       "source": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/golden-pothos"
     },
-    "verified": false,
+    "verified": true,
     "scientific_name": "Epipremnum aureum",
     "care_data": {
       "soil": "Terriccio universale leggero e ben drenante.",
@@ -101,7 +101,7 @@
       "humans": "unknown",
       "source": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/swiss-cheese-plant"
     },
-    "verified": false,
+    "verified": true,
     "scientific_name": "Monstera deliciosa",
     "care_data": {
       "soil": "Terriccio ricco, soffice e ben drenante.",
@@ -130,7 +130,7 @@
       "humans": "unknown",
       "source": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/true-aloe"
     },
-    "verified": false,
+    "verified": true,
     "scientific_name": "Aloe vera",
     "care_data": {
       "soil": "Terriccio per piante grasse, molto drenante.",
@@ -158,7 +158,7 @@
       "humans": "unknown",
       "source": "https://www.aspca.org/node/49541"
     },
-    "verified": false,
+    "verified": true,
     "scientific_name": "Salvia officinalis",
     "care_data": {
       "soil": "Terreno drenante, anche povero.",
@@ -184,9 +184,9 @@
     "toxicity": {
       "pets": "non_toxic",
       "humans": "unknown",
-      "source": null
+      "source": "https://www.aspca.org/node/49526"
     },
-    "verified": false,
+    "verified": true,
     "scientific_name": "Thymus vulgaris",
     "care_data": {
       "soil": "Terreno molto drenante, sabbioso e povero.",
@@ -210,11 +210,11 @@
     "min_temp_c": -15,
     "wind_tolerance": "medium",
     "toxicity": {
-      "pets": "unknown",
+      "pets": "toxic",
       "humans": "unknown",
-      "source": null
+      "source": "https://aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/oregano"
     },
-    "verified": false,
+    "verified": true,
     "scientific_name": "Origanum vulgare",
     "care_data": {
       "soil": "Terreno drenante, anche povero.",
@@ -243,7 +243,7 @@
       "humans": "unknown",
       "source": "https://www.aspca.org/node/49516"
     },
-    "verified": false,
+    "verified": true,
     "scientific_name": "Ocimum basilicum",
     "care_data": {
       "soil": "Terriccio ricco e ben drenante.",
@@ -270,9 +270,9 @@
     "toxicity": {
       "pets": "toxic",
       "humans": "unknown",
-      "source": null
+      "source": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/mint"
     },
-    "verified": false,
+    "verified": true,
     "scientific_name": "Mentha × piperita",
     "care_data": {
       "soil": "Terreno ricco e fresco.",
@@ -299,9 +299,9 @@
     "toxicity": {
       "pets": "toxic",
       "humans": "unknown",
-      "source": null
+      "source": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/parsley"
     },
-    "verified": false,
+    "verified": true,
     "scientific_name": "Petroselinum crispum",
     "care_data": {
       "soil": "Terriccio ricco e ben drenante.",
@@ -385,9 +385,9 @@
     "toxicity": {
       "pets": "non_toxic",
       "humans": "unknown",
-      "source": null
+      "source": "https://www.aspca.org/node/4986"
     },
-    "verified": false,
+    "verified": true,
     "scientific_name": "Echeveria elegans",
     "care_data": {
       "soil": "Terriccio per succulente, molto drenante.",
@@ -445,7 +445,7 @@
       "humans": "unknown",
       "source": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/geranium"
     },
-    "verified": false,
+    "verified": true,
     "scientific_name": "Pelargonium × hortorum",
     "care_data": {
       "soil": "Terriccio universale ben drenante.",
@@ -471,9 +471,9 @@
     "toxicity": {
       "pets": "non_toxic",
       "humans": "unknown",
-      "source": null
+      "source": "https://www.aspca.org/node/5239"
     },
-    "verified": false,
+    "verified": true,
     "scientific_name": "Petunia × hybrida",
     "care_data": {
       "soil": "Terriccio ricco e ben drenante.",
@@ -553,7 +553,7 @@
     "min_temp_c": -20,
     "wind_tolerance": "medium",
     "toxicity": {
-      "pets": "non_toxic",
+      "pets": "unknown",
       "humans": "unknown",
       "source": null
     },
@@ -584,9 +584,9 @@
     "toxicity": {
       "pets": "toxic",
       "humans": "unknown",
-      "source": null
+      "source": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/daisy"
     },
-    "verified": false,
+    "verified": true,
     "scientific_name": "Leucanthemum vulgare",
     "care_data": {
       "soil": "Terreno ben drenante.",
@@ -642,7 +642,7 @@
       "humans": "unknown",
       "source": "https://www.aspca.org/node/5240"
     },
-    "verified": false,
+    "verified": true,
     "scientific_name": "Phalaenopsis spp.",
     "care_data": {
       "soil": "Substrato specifico per orchidee (corteccia), mai terriccio comune.",
@@ -670,7 +670,7 @@
       "humans": "toxic",
       "source": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/oleander ; https://www.rhs.org.uk/plants/98456/nerium-oleander/details"
     },
-    "verified": false,
+    "verified": true,
     "scientific_name": "Nerium oleander",
     "care_data": {
       "soil": "Terreno ben drenante.",
@@ -699,7 +699,7 @@
       "humans": "unknown",
       "source": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hydrangea"
     },
-    "verified": false,
+    "verified": true,
     "scientific_name": "Hydrangea macrophylla",
     "care_data": {
       "soil": "Terreno acido, ricco e fresco.",
@@ -725,9 +725,9 @@
     "toxicity": {
       "pets": "non_toxic",
       "humans": "unknown",
-      "source": null
+      "source": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/rose"
     },
-    "verified": false,
+    "verified": true,
     "scientific_name": "Rosa spp.",
     "care_data": {
       "soil": "Terreno ricco e ben drenante.",
@@ -753,9 +753,9 @@
     "toxicity": {
       "pets": "non_toxic",
       "humans": "unknown",
-      "source": null
+      "source": "https://aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/camellia"
     },
-    "verified": false,
+    "verified": true,
     "scientific_name": "Camellia japonica",
     "care_data": {
       "soil": "Terreno acido, ricco e ben drenante.",
@@ -811,9 +811,9 @@
     "toxicity": {
       "pets": "toxic",
       "humans": "unknown",
-      "source": null
+      "source": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bay-laurel"
     },
-    "verified": false,
+    "verified": true,
     "scientific_name": "Laurus nobilis",
     "care_data": {
       "soil": "Terreno ben drenante.",
@@ -837,18 +837,18 @@
     "min_temp_c": -20,
     "wind_tolerance": "medium",
     "toxicity": {
-      "pets": "toxic",
+      "pets": "non_toxic",
       "humans": "unknown",
-      "source": null
+      "source": "https://www.aspca.org/node/5341"
     },
-    "verified": false,
+    "verified": true,
     "scientific_name": "Hibiscus syriacus",
     "care_data": {
       "soil": "Terreno ricco e ben drenante.",
       "fertilizing": "Concime per piante fiorite in primavera ed estate.",
       "repotting": "Ogni 2 anni, in primavera.",
       "watering_guide": "Controlla il terreno: annaffia quando lo strato superficiale è asciutto, senza lasciarlo mai a lungo secco.",
-      "notes": "Assunto Hibiscus syriacus: da verificare."
+      "notes": "Cresce bene in pieno sole o mezz'ombra."
     }
   },
   {
@@ -867,9 +867,9 @@
     "toxicity": {
       "pets": "toxic",
       "humans": "unknown",
-      "source": null
+      "source": "https://aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/lantana"
     },
-    "verified": false,
+    "verified": true,
     "scientific_name": "Lantana camara",
     "care_data": {
       "soil": "Terreno ben drenante.",
@@ -894,11 +894,11 @@
     "min_temp_c": -5,
     "wind_tolerance": "medium",
     "toxicity": {
-      "pets": "unknown",
+      "pets": "non_toxic",
       "humans": "unknown",
-      "source": null
+      "source": "https://www.aspca.org/node/4786"
     },
-    "verified": false,
+    "verified": true,
     "scientific_name": "Trachelospermum jasminoides",
     "care_data": {
       "soil": "Terreno ricco e ben drenante.",
@@ -925,9 +925,9 @@
     "toxicity": {
       "pets": "toxic",
       "humans": "unknown",
-      "source": null
+      "source": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/english-ivy"
     },
-    "verified": false,
+    "verified": true,
     "scientific_name": "Hedera helix",
     "care_data": {
       "soil": "Terreno ricco e ben drenante.",
@@ -984,7 +984,7 @@
       "humans": "unknown",
       "source": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/lemon"
     },
-    "verified": false,
+    "verified": true,
     "scientific_name": "Citrus × limon",
     "care_data": {
       "soil": "Terriccio per agrumi, ben drenante.",
@@ -1008,7 +1008,7 @@
     "min_temp_c": -8,
     "wind_tolerance": "high",
     "toxicity": {
-      "pets": "non_toxic",
+      "pets": "unknown",
       "humans": "unknown",
       "source": null
     },
@@ -1036,7 +1036,7 @@
     "min_temp_c": -15,
     "wind_tolerance": "low",
     "toxicity": {
-      "pets": "non_toxic",
+      "pets": "unknown",
       "humans": "unknown",
       "source": null
     },
@@ -1070,7 +1070,7 @@
       "humans": "unknown",
       "source": "https://www.aspca.org/node/5512"
     },
-    "verified": false,
+    "verified": true,
     "scientific_name": "Ficus benjamina",
     "care_data": {
       "soil": "Terriccio universale ben drenante.",
@@ -1097,16 +1097,16 @@
     "toxicity": {
       "pets": "toxic",
       "humans": "unknown",
-      "source": null
+      "source": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/calamondin-orange"
     },
-    "verified": false,
+    "verified": true,
     "scientific_name": "Citrus × microcarpa",
     "care_data": {
       "soil": "Terriccio per agrumi, ben drenante.",
       "fertilizing": "Concime per agrumi in primavera ed estate.",
       "repotting": "Ogni 2 anni, in primavera.",
       "watering_guide": "Controlla il terreno: annaffia quando lo strato superficiale è asciutto, senza lasciarlo mai a lungo secco.",
-      "notes": "Assunto Citrus × microcarpa: da verificare."
+      "notes": "Piccolo agrume ornamentale (calamondino): d'inverno ripara dal gelo."
     }
   },
   {
@@ -1126,9 +1126,9 @@
     "toxicity": {
       "pets": "toxic",
       "humans": "unknown",
-      "source": null
+      "source": "https://www.aspca.org/node/5006"
     },
-    "verified": false,
+    "verified": true,
     "scientific_name": "Hosta spp.",
     "care_data": {
       "soil": "Terreno ricco, fresco e ben drenante.",
@@ -1156,16 +1156,16 @@
     "toxicity": {
       "pets": "non_toxic",
       "humans": "unknown",
-      "source": null
+      "source": "https://aspca.org/node/4659"
     },
-    "verified": false,
+    "verified": true,
     "scientific_name": "Nephrolepis exaltata",
     "care_data": {
       "soil": "Terriccio leggero e ricco di humus.",
       "fertilizing": "Concime liquido diluito in primavera ed estate.",
       "repotting": "Ogni 1-2 anni.",
       "watering_guide": "Controlla il terreno: deve restare leggermente umido, mai zuppo.",
-      "notes": "Ama l'aria umida. Assunto Nephrolepis exaltata."
+      "notes": "Ama l'aria umida."
     }
   },
   {
@@ -1186,9 +1186,9 @@
     "toxicity": {
       "pets": "non_toxic",
       "humans": "unknown",
-      "source": null
+      "source": "https://www.aspca.org/node/4726"
     },
-    "verified": false,
+    "verified": true,
     "scientific_name": "Aspidistra elatior",
     "care_data": {
       "soil": "Terriccio universale ben drenante.",
@@ -1218,7 +1218,7 @@
       "humans": "unknown",
       "source": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bird-paradise-flower"
     },
-    "verified": false,
+    "verified": true,
     "scientific_name": "Strelitzia reginae",
     "care_data": {
       "soil": "Terriccio ricco e ben drenante.",
@@ -1278,7 +1278,7 @@
       "humans": "unknown",
       "source": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/snake-plant"
     },
-    "verified": false,
+    "verified": true,
     "scientific_name": "Dracaena trifasciata",
     "care_data": {
       "soil": "Terriccio per succulente, molto drenante.",
@@ -1361,9 +1361,9 @@
     "toxicity": {
       "pets": "toxic",
       "humans": "unknown",
-      "source": null
+      "source": "https://www.aspca.org/node/5456"
     },
-    "verified": false,
+    "verified": true,
     "scientific_name": "Solanum lycopersicum",
     "care_data": {
       "soil": "Terriccio ricco e ben drenante.",
@@ -1388,11 +1388,11 @@
     "min_temp_c": -15,
     "wind_tolerance": "low",
     "toxicity": {
-      "pets": "unknown",
+      "pets": "non_toxic",
       "humans": "unknown",
-      "source": null
+      "source": "https://www.aspca.org/node/5414"
     },
-    "verified": false,
+    "verified": true,
     "scientific_name": "Fragaria × ananassa",
     "care_data": {
       "soil": "Terriccio ricco e ben drenante.",
