@@ -1,9 +1,9 @@
 import uuid
 from datetime import datetime
 from decimal import Decimal
-from typing import Literal
+from typing import Annotated, Literal
 
-from pydantic import BaseModel, ConfigDict, Field
+from pydantic import BaseModel, ConfigDict, Field, StringConstraints
 
 SpaceType = Literal["balcony", "terrace", "garden", "indoor"]
 Orientation = Literal["north", "east", "south", "west"]
@@ -13,9 +13,11 @@ Level = Literal["low", "medium", "high"]
 CoverType = Literal["covered", "partial", "open"]
 ClimateZone = Literal["alpine", "po_valley", "apennine", "adriatic", "ligurian_tyrrhenian", "mediterranean"]
 
+ProjectName = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=100)]
+
 
 class ProjectCreate(BaseModel):
-    name: str = Field(min_length=1, max_length=100)
+    name: ProjectName
     description: str | None = None
     space_type: SpaceType
     area_m2: Decimal | None = Field(default=None, gt=0, max_digits=8, decimal_places=2)
@@ -31,7 +33,7 @@ class ProjectCreate(BaseModel):
 class ProjectUpdate(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
-    name: str | None = Field(default=None, min_length=1, max_length=100)
+    name: ProjectName | None = None
     description: str | None = None
     space_type: SpaceType | None = None
     area_m2: Decimal | None = Field(default=None, gt=0, max_digits=8, decimal_places=2)

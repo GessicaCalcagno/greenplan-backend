@@ -22,7 +22,7 @@ IGNORED_MESSAGES = [
     "Sono qui che aspetto... {name} sente la tua mancanza. Passiamo a trovarlo?",
 ]
 HAPPY_MESSAGES = [
-    "Tutto tranquillo! Le tue piante stanno bene, brava!",
+      "Tutto tranquillo! Le tue piante stanno bene, ottimo lavoro!",
     "Che bella giornata verde! Nessuna pianta ha sete, per ora.",
     "Evviva! Oggi non c'è nulla da fare. Goditi il tuo angolo verde!",
 ]

@@ -8,6 +8,7 @@ from app.db.session import SessionLocal
 from app.models.plant import Plant
 
 SEED_FILE = Path(__file__).resolve().parent.parent / "app" / "data" / "plants_seed.json"
+COLUMNS = set(Plant.__table__.columns.keys())
 
 
 def main() -> None:
@@ -15,6 +16,10 @@ def main() -> None:
     db = SessionLocal()
     try:
         for item in items:
+            unknown = set(item) - COLUMNS
+            if unknown:
+                raise ValueError(f"{item.get('external_id')}: chiavi sconosciute {unknown}")
+
             plant = db.scalar(
                 select(Plant).where(Plant.provider == "curated", Plant.external_id == item["external_id"])
             )

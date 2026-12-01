@@ -23,8 +23,6 @@ def evaluate(project, plant) -> dict:
 
     def add(rule: str, severity: str, message: str) -> None:
         reasons.append({"rule": rule, "severity": severity, "message": message})
-        if severity == "penalty":
-            pass
 
     def missing(rule: str, what: str) -> None:
         state["missing"] = True
