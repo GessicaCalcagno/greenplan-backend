@@ -19,7 +19,7 @@ def test_register_ok(client):
 
 def test_register_duplicate_email(client):
     register(client)
-    assert register(client).status_code == 422
+    assert register(client).status_code == 409
 
 
 def test_register_short_password(client):

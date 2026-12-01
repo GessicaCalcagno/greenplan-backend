@@ -9,6 +9,10 @@ from app.core.config import settings
 ALGORITHM = "HS256"
 _hasher = PasswordHasher()
 
+# Hash finto: serve a fare sempre una verifica lenta anche quando l'email non esiste,
+# così i tempi di risposta del login non rivelano quali email sono registrate.
+DUMMY_HASH = _hasher.hash("password-finta-solo-per-i-tempi")
+
 
 def hash_password(password: str) -> str:
     return _hasher.hash(password)
