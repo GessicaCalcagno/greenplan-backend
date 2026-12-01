@@ -1,1033 +1,1433 @@
 [
-    {
-        "external_id": "rosmarino",
-        "common_name": "Rosmarino",
-        "archetype": "aromatic",
-        "suitable_spaces": [
-            "outdoor"
-        ],
-        "light_needs": [
-            "full_sun"
-        ],
-        "water_need": "low",
-        "min_temp_c": -10,
-        "wind_tolerance": "high",
-        "toxicity": {
-            "pets": "non_toxic",
-            "humans": "unknown",
-            "source": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/rosemary"
-        },
-        "verified": false
+  {
+    "external_id": "rosmarino",
+    "common_name": "Rosmarino",
+    "archetype": "aromatic",
+    "suitable_spaces": [
+      "outdoor"
+    ],
+    "light_needs": [
+      "full_sun"
+    ],
+    "water_need": "low",
+    "min_temp_c": -10,
+    "wind_tolerance": "high",
+    "toxicity": {
+      "pets": "non_toxic",
+      "humans": "unknown",
+      "source": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/rosemary"
     },
-    {
-        "external_id": "lavanda",
-        "common_name": "Lavanda",
-        "archetype": "aromatic",
-        "suitable_spaces": [
-            "outdoor"
-        ],
-        "light_needs": [
-            "full_sun"
-        ],
-        "water_need": "low",
-        "min_temp_c": -15,
-        "wind_tolerance": "medium",
-        "toxicity": {
-            "pets": "toxic",
-            "humans": "unknown",
-            "source": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lavender"
-        },
-        "verified": false
-    },
-    {
-        "external_id": "pothos",
-        "common_name": "Pothos",
-        "archetype": "foliage",
-        "suitable_spaces": [
-            "indoor"
-        ],
-        "light_needs": [
-            "partial_shade"
-        ],
-        "water_need": "medium",
-        "min_temp_c": 10,
-        "wind_tolerance": null,
-        "toxicity": {
-            "pets": "toxic",
-            "humans": "unknown",
-            "source": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/golden-pothos"
-        },
-        "verified": false
-    },
-    {
-        "external_id": "monstera",
-        "common_name": "Monstera",
-        "archetype": "foliage",
-        "suitable_spaces": [
-            "indoor"
-        ],
-        "light_needs": [
-            "partial_shade"
-        ],
-        "water_need": "medium",
-        "min_temp_c": 10,
-        "wind_tolerance": null,
-        "toxicity": {
-            "pets": "toxic",
-            "humans": "unknown",
-            "source": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/swiss-cheese-plant"
-        },
-        "verified": false
-    },
-    {
-        "external_id": "aloe-vera",
-        "common_name": "Aloe vera",
-        "archetype": "succulent",
-        "suitable_spaces": [
-            "indoor",
-            "outdoor"
-        ],
-        "light_needs": [
-            "full_sun"
-        ],
-        "water_need": "low",
-        "min_temp_c": 5,
-        "wind_tolerance": "low",
-        "toxicity": {
-            "pets": "toxic",
-            "humans": "unknown",
-            "source": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/true-aloe"
-        },
-        "verified": false
-    },
-    {
-        "external_id": "salvia",
-        "common_name": "Salvia",
-        "archetype": "aromatic",
-        "suitable_spaces": [
-            "outdoor"
-        ],
-        "light_needs": [
-            "full_sun"
-        ],
-        "water_need": "low",
-        "min_temp_c": -15,
-        "wind_tolerance": "medium",
-        "toxicity": {
-            "pets": "non_toxic",
-            "humans": "unknown",
-            "source": "https://www.aspca.org/node/49541"
-        },
-        "verified": false
-    },
-    {
-        "external_id": "timo",
-        "common_name": "Timo",
-        "archetype": "aromatic",
-        "suitable_spaces": [
-            "outdoor"
-        ],
-        "light_needs": [
-            "full_sun"
-        ],
-        "water_need": "low",
-        "min_temp_c": -15,
-        "wind_tolerance": "medium",
-        "toxicity": {
-            "pets": "non_toxic",
-            "humans": "unknown",
-            "source": null
-        },
-        "verified": false
-    },
-    {
-        "external_id": "origano",
-        "common_name": "Origano",
-        "archetype": "aromatic",
-        "suitable_spaces": [
-            "outdoor"
-        ],
-        "light_needs": [
-            "full_sun"
-        ],
-        "water_need": "low",
-        "min_temp_c": -15,
-        "wind_tolerance": "medium",
-        "toxicity": {
-            "pets": "unknown",
-            "humans": "unknown",
-            "source": null
-        },
-        "verified": false
-    },
-    {
-        "external_id": "basilico",
-        "common_name": "Basilico",
-        "archetype": "aromatic",
-        "suitable_spaces": [
-            "indoor",
-            "outdoor"
-        ],
-        "light_needs": [
-            "full_sun"
-        ],
-        "water_need": "medium",
-        "min_temp_c": 5,
-        "wind_tolerance": "low",
-        "toxicity": {
-            "pets": "non_toxic",
-            "humans": "unknown",
-            "source": "https://www.aspca.org/node/49516"
-        },
-        "verified": false
-    },
-    {
-        "external_id": "menta",
-        "common_name": "Menta",
-        "archetype": "aromatic",
-        "suitable_spaces": [
-            "outdoor"
-        ],
-        "light_needs": [
-            "full_sun",
-            "partial_shade"
-        ],
-        "water_need": "high",
-        "min_temp_c": -15,
-        "wind_tolerance": "medium",
-        "toxicity": {
-            "pets": "toxic",
-            "humans": "unknown",
-            "source": null
-        },
-        "verified": false
-    },
-    {
-        "external_id": "prezzemolo",
-        "common_name": "Prezzemolo",
-        "archetype": "aromatic",
-        "suitable_spaces": [
-            "outdoor"
-        ],
-        "light_needs": [
-            "full_sun",
-            "partial_shade"
-        ],
-        "water_need": "medium",
-        "min_temp_c": -10,
-        "wind_tolerance": "low",
-        "toxicity": {
-            "pets": "toxic",
-            "humans": "unknown",
-            "source": null
-        },
-        "verified": false
-    },
-    {
-        "external_id": "sedum",
-        "common_name": "Sedum",
-        "archetype": "succulent",
-        "suitable_spaces": [
-            "outdoor"
-        ],
-        "light_needs": [
-            "full_sun"
-        ],
-        "water_need": "low",
-        "min_temp_c": -15,
-        "wind_tolerance": "medium",
-        "toxicity": {
-            "pets": "unknown",
-            "humans": "unknown",
-            "source": null
-        },
-        "verified": false
-    },
-    {
-        "external_id": "semprevivo",
-        "common_name": "Semprevivo",
-        "archetype": "succulent",
-        "suitable_spaces": [
-            "outdoor"
-        ],
-        "light_needs": [
-            "full_sun"
-        ],
-        "water_need": "low",
-        "min_temp_c": -20,
-        "wind_tolerance": "high",
-        "toxicity": {
-            "pets": "unknown",
-            "humans": "unknown",
-            "source": null
-        },
-        "verified": false
-    },
-    {
-        "external_id": "echeveria",
-        "common_name": "Echeveria",
-        "archetype": "succulent",
-        "suitable_spaces": [
-            "indoor",
-            "outdoor"
-        ],
-        "light_needs": [
-            "full_sun",
-            "partial_shade"
-        ],
-        "water_need": "low",
-        "min_temp_c": 5,
-        "wind_tolerance": "low",
-        "toxicity": {
-            "pets": "non_toxic",
-            "humans": "unknown",
-            "source": null
-        },
-        "verified": false
-    },
-    {
-        "external_id": "fico-d-india",
-        "common_name": "Fico d'India",
-        "archetype": "succulent",
-        "suitable_spaces": [
-            "outdoor"
-        ],
-        "light_needs": [
-            "full_sun"
-        ],
-        "water_need": "low",
-        "min_temp_c": -5,
-        "wind_tolerance": "high",
-        "toxicity": {
-            "pets": "unknown",
-            "humans": "unknown",
-            "source": null
-        },
-        "verified": false
-    },
-    {
-        "external_id": "geranio",
-        "common_name": "Geranio",
-        "archetype": "flower",
-        "suitable_spaces": [
-            "indoor",
-            "outdoor"
-        ],
-        "light_needs": [
-            "full_sun",
-            "partial_shade"
-        ],
-        "water_need": "medium",
-        "min_temp_c": 1,
-        "wind_tolerance": "medium",
-        "toxicity": {
-            "pets": "toxic",
-            "humans": "unknown",
-            "source": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/geranium"
-        },
-        "verified": false
-    },
-    {
-        "external_id": "petunia",
-        "common_name": "Petunia",
-        "archetype": "flower",
-        "suitable_spaces": [
-            "outdoor"
-        ],
-        "light_needs": [
-            "full_sun"
-        ],
-        "water_need": "medium",
-        "min_temp_c": 1,
-        "wind_tolerance": "low",
-        "toxicity": {
-            "pets": "non_toxic",
-            "humans": "unknown",
-            "source": null
-        },
-        "verified": false
-    },
-    {
-        "external_id": "gazania",
-        "common_name": "Gazania",
-        "archetype": "flower",
-        "suitable_spaces": [
-            "outdoor"
-        ],
-        "light_needs": [
-            "full_sun"
-        ],
-        "water_need": "low",
-        "min_temp_c": -5,
-        "wind_tolerance": "medium",
-        "toxicity": {
-            "pets": "unknown",
-            "humans": "unknown",
-            "source": null
-        },
-        "verified": false
-    },
-    {
-        "external_id": "verbena",
-        "common_name": "Verbena",
-        "archetype": "flower",
-        "suitable_spaces": [
-            "outdoor"
-        ],
-        "light_needs": [
-            "full_sun"
-        ],
-        "water_need": "medium",
-        "min_temp_c": -5,
-        "wind_tolerance": "medium",
-        "toxicity": {
-            "pets": "unknown",
-            "humans": "unknown",
-            "source": null
-        },
-        "verified": false
-    },
-    {
-        "external_id": "echinacea",
-        "common_name": "Echinacea",
-        "archetype": "flower",
-        "suitable_spaces": [
-            "outdoor"
-        ],
-        "light_needs": [
-            "full_sun"
-        ],
-        "water_need": "medium",
-        "min_temp_c": -20,
-        "wind_tolerance": "medium",
-        "toxicity": {
-            "pets": "non_toxic",
-            "humans": "unknown",
-            "source": null
-        },
-        "verified": false
-    },
-    {
-        "external_id": "margherita",
-        "common_name": "Margherita",
-        "archetype": "flower",
-        "suitable_spaces": [
-            "outdoor"
-        ],
-        "light_needs": [
-            "full_sun",
-            "partial_shade"
-        ],
-        "water_need": "medium",
-        "min_temp_c": -15,
-        "wind_tolerance": "medium",
-        "toxicity": {
-            "pets": "toxic",
-            "humans": "unknown",
-            "source": null
-        },
-        "verified": false
-    },
-    {
-        "external_id": "agapanto",
-        "common_name": "Agapanto",
-        "archetype": "flower",
-        "suitable_spaces": [
-            "outdoor"
-        ],
-        "light_needs": [
-            "full_sun"
-        ],
-        "water_need": "medium",
-        "min_temp_c": -5,
-        "wind_tolerance": "medium",
-        "toxicity": {
-            "pets": "toxic",
-            "humans": "unknown",
-            "source": null
-        },
-        "verified": false
-    },
-    {
-        "external_id": "orchidea-phalaenopsis",
-        "common_name": "Orchidea (Phalaenopsis)",
-        "archetype": "flower",
-        "suitable_spaces": [
-            "indoor"
-        ],
-        "light_needs": [
-            "partial_shade"
-        ],
-        "water_need": "medium",
-        "min_temp_c": 15,
-        "wind_tolerance": null,
-        "toxicity": {
-            "pets": "non_toxic",
-            "humans": "unknown",
-            "source": "https://www.aspca.org/node/5240"
-        },
-        "verified": false
-    },
-    {
-        "external_id": "oleandro",
-        "common_name": "Oleandro",
-        "archetype": "shrub",
-        "suitable_spaces": [
-            "outdoor"
-        ],
-        "light_needs": [
-            "full_sun"
-        ],
-        "water_need": "medium",
-        "min_temp_c": -5,
-        "wind_tolerance": "high",
-        "toxicity": {
-            "pets": "toxic",
-            "humans": "toxic",
-            "source": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/oleander ; https://www.rhs.org.uk/plants/98456/nerium-oleander/details"
-        },
-        "verified": false
-    },
-    {
-        "external_id": "ortensia",
-        "common_name": "Ortensia",
-        "archetype": "shrub",
-        "suitable_spaces": [
-            "outdoor"
-        ],
-        "light_needs": [
-            "full_sun",
-            "partial_shade"
-        ],
-        "water_need": "high",
-        "min_temp_c": -15,
-        "wind_tolerance": "low",
-        "toxicity": {
-            "pets": "toxic",
-            "humans": "unknown",
-            "source": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hydrangea"
-        },
-        "verified": false
-    },
-    {
-        "external_id": "rosa",
-        "common_name": "Rosa",
-        "archetype": "shrub",
-        "suitable_spaces": [
-            "outdoor"
-        ],
-        "light_needs": [
-            "full_sun"
-        ],
-        "water_need": "medium",
-        "min_temp_c": -15,
-        "wind_tolerance": "medium",
-        "toxicity": {
-            "pets": "non_toxic",
-            "humans": "unknown",
-            "source": null
-        },
-        "verified": false
-    },
-    {
-        "external_id": "camelia",
-        "common_name": "Camelia",
-        "archetype": "shrub",
-        "suitable_spaces": [
-            "outdoor"
-        ],
-        "light_needs": [
-            "partial_shade"
-        ],
-        "water_need": "medium",
-        "min_temp_c": -10,
-        "wind_tolerance": "low",
-        "toxicity": {
-            "pets": "non_toxic",
-            "humans": "unknown",
-            "source": null
-        },
-        "verified": false
-    },
-    {
-        "external_id": "pittosporo",
-        "common_name": "Pittosporo",
-        "archetype": "shrub",
-        "suitable_spaces": [
-            "outdoor"
-        ],
-        "light_needs": [
-            "full_sun",
-            "partial_shade"
-        ],
-        "water_need": "medium",
-        "min_temp_c": -5,
-        "wind_tolerance": "high",
-        "toxicity": {
-            "pets": "unknown",
-            "humans": "unknown",
-            "source": null
-        },
-        "verified": false
-    },
-    {
-        "external_id": "alloro",
-        "common_name": "Alloro",
-        "archetype": "shrub",
-        "suitable_spaces": [
-            "outdoor"
-        ],
-        "light_needs": [
-            "full_sun",
-            "partial_shade"
-        ],
-        "water_need": "low",
-        "min_temp_c": -10,
-        "wind_tolerance": "medium",
-        "toxicity": {
-            "pets": "toxic",
-            "humans": "unknown",
-            "source": null
-        },
-        "verified": false
-    },
-    {
-        "external_id": "ibisco",
-        "common_name": "Ibisco",
-        "archetype": "shrub",
-        "suitable_spaces": [
-            "outdoor"
-        ],
-        "light_needs": [
-            "full_sun"
-        ],
-        "water_need": "medium",
-        "min_temp_c": -20,
-        "wind_tolerance": "medium",
-        "toxicity": {
-            "pets": "toxic",
-            "humans": "unknown",
-            "source": null
-        },
-        "verified": false
-    },
-    {
-        "external_id": "lantana",
-        "common_name": "Lantana",
-        "archetype": "shrub",
-        "suitable_spaces": [
-            "outdoor"
-        ],
-        "light_needs": [
-            "full_sun"
-        ],
-        "water_need": "low",
-        "min_temp_c": -5,
-        "wind_tolerance": "medium",
-        "toxicity": {
-            "pets": "toxic",
-            "humans": "unknown",
-            "source": null
-        },
-        "verified": false
-    },
-    {
-        "external_id": "gelsomino-rincospermo",
-        "common_name": "Gelsomino rincospermo",
-        "archetype": "climber",
-        "suitable_spaces": [
-            "outdoor"
-        ],
-        "light_needs": [
-            "full_sun",
-            "partial_shade"
-        ],
-        "water_need": "medium",
-        "min_temp_c": -5,
-        "wind_tolerance": "medium",
-        "toxicity": {
-            "pets": "unknown",
-            "humans": "unknown",
-            "source": null
-        },
-        "verified": false
-    },
-    {
-        "external_id": "edera",
-        "common_name": "Edera",
-        "archetype": "climber",
-        "suitable_spaces": [
-            "outdoor"
-        ],
-        "light_needs": [
-            "shade",
-            "partial_shade"
-        ],
-        "water_need": "medium",
-        "min_temp_c": -15,
-        "wind_tolerance": "high",
-        "toxicity": {
-            "pets": "toxic",
-            "humans": "unknown",
-            "source": null
-        },
-        "verified": false
-    },
-    {
-        "external_id": "bougainvillea",
-        "common_name": "Bougainvillea",
-        "archetype": "climber",
-        "suitable_spaces": [
-            "outdoor"
-        ],
-        "light_needs": [
-            "full_sun"
-        ],
-        "water_need": "low",
-        "min_temp_c": 3,
-        "wind_tolerance": "low",
-        "toxicity": {
-            "pets": "unknown",
-            "humans": "unknown",
-            "source": null
-        },
-        "verified": false
-    },
-    {
-        "external_id": "limone-in-vaso",
-        "common_name": "Limone in vaso",
-        "archetype": "tree",
-        "suitable_spaces": [
-            "indoor",
-            "outdoor"
-        ],
-        "light_needs": [
-            "full_sun"
-        ],
-        "water_need": "medium",
-        "min_temp_c": 1,
-        "wind_tolerance": "medium",
-        "toxicity": {
-            "pets": "toxic",
-            "humans": "unknown",
-            "source": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/lemon"
-        },
-        "verified": false
-    },
-    {
-        "external_id": "ulivo",
-        "common_name": "Ulivo",
-        "archetype": "tree",
-        "suitable_spaces": [
-            "outdoor"
-        ],
-        "light_needs": [
-            "full_sun"
-        ],
-        "water_need": "low",
-        "min_temp_c": -8,
-        "wind_tolerance": "high",
-        "toxicity": {
-            "pets": "non_toxic",
-            "humans": "unknown",
-            "source": null
-        },
-        "verified": false
-    },
-    {
-        "external_id": "acero-giapponese",
-        "common_name": "Acero giapponese",
-        "archetype": "tree",
-        "suitable_spaces": [
-            "outdoor"
-        ],
-        "light_needs": [
-            "partial_shade"
-        ],
-        "water_need": "medium",
-        "min_temp_c": -15,
-        "wind_tolerance": "low",
-        "toxicity": {
-            "pets": "non_toxic",
-            "humans": "unknown",
-            "source": null
-        },
-        "verified": false
-    },
-    {
-        "external_id": "ficus",
-        "common_name": "Ficus",
-        "archetype": "tree",
-        "suitable_spaces": [
-            "indoor",
-            "outdoor"
-        ],
-        "light_needs": [
-            "full_sun",
-            "partial_shade"
-        ],
-        "water_need": "medium",
-        "min_temp_c": 5,
-        "wind_tolerance": "low",
-        "toxicity": {
-            "pets": "toxic",
-            "humans": "unknown",
-            "source": "https://www.aspca.org/node/5512"
-        },
-        "verified": false
-    },
-    {
-        "external_id": "mandarino-cinese",
-        "common_name": "Mandarino cinese",
-        "archetype": "tree",
-        "suitable_spaces": [
-            "indoor",
-            "outdoor"
-        ],
-        "light_needs": [
-            "full_sun"
-        ],
-        "water_need": "medium",
-        "min_temp_c": -2,
-        "wind_tolerance": "low",
-        "toxicity": {
-            "pets": "toxic",
-            "humans": "unknown",
-            "source": null
-        },
-        "verified": false
-    },
-    {
-        "external_id": "hosta",
-        "common_name": "Hosta",
-        "archetype": "foliage",
-        "suitable_spaces": [
-            "outdoor"
-        ],
-        "light_needs": [
-            "shade",
-            "partial_shade"
-        ],
-        "water_need": "high",
-        "min_temp_c": -20,
-        "wind_tolerance": "low",
-        "toxicity": {
-            "pets": "toxic",
-            "humans": "unknown",
-            "source": null
-        },
-        "verified": false
-    },
-    {
-        "external_id": "felce",
-        "common_name": "Felce",
-        "archetype": "foliage",
-        "suitable_spaces": [
-            "indoor",
-            "outdoor"
-        ],
-        "light_needs": [
-            "shade",
-            "partial_shade"
-        ],
-        "water_need": "high",
-        "min_temp_c": 10,
-        "wind_tolerance": "low",
-        "toxicity": {
-            "pets": "non_toxic",
-            "humans": "unknown",
-            "source": null
-        },
-        "verified": false
-    },
-    {
-        "external_id": "aspidistra",
-        "common_name": "Aspidistra",
-        "archetype": "foliage",
-        "suitable_spaces": [
-            "indoor",
-            "outdoor"
-        ],
-        "light_needs": [
-            "shade",
-            "partial_shade"
-        ],
-        "water_need": "low",
-        "min_temp_c": -5,
-        "wind_tolerance": "low",
-        "toxicity": {
-            "pets": "non_toxic",
-            "humans": "unknown",
-            "source": null
-        },
-        "verified": false
-    },
-    {
-        "external_id": "strelitzia",
-        "common_name": "Strelitzia",
-        "archetype": "foliage",
-        "suitable_spaces": [
-            "indoor",
-            "outdoor"
-        ],
-        "light_needs": [
-            "full_sun",
-            "partial_shade"
-        ],
-        "water_need": "medium",
-        "min_temp_c": 10,
-        "wind_tolerance": "medium",
-        "toxicity": {
-            "pets": "toxic",
-            "humans": "unknown",
-            "source": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bird-paradise-flower"
-        },
-        "verified": false
-    },
-    {
-        "external_id": "coleus",
-        "common_name": "Coleus",
-        "archetype": "foliage",
-        "suitable_spaces": [
-            "indoor",
-            "outdoor"
-        ],
-        "light_needs": [
-            "partial_shade",
-            "full_sun"
-        ],
-        "water_need": "medium",
-        "min_temp_c": 5,
-        "wind_tolerance": "low",
-        "toxicity": {
-            "pets": "toxic",
-            "humans": "unknown",
-            "source": null
-        },
-        "verified": false
-    },
-    {
-        "external_id": "sansevieria",
-        "common_name": "Sansevieria",
-        "archetype": "foliage",
-        "suitable_spaces": [
-            "indoor",
-            "outdoor"
-        ],
-        "light_needs": [
-            "full_sun",
-            "partial_shade"
-        ],
-        "water_need": "low",
-        "min_temp_c": 5,
-        "wind_tolerance": "low",
-        "toxicity": {
-            "pets": "toxic",
-            "humans": "unknown",
-            "source": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/snake-plant"
-        },
-        "verified": false
-    },
-    {
-        "external_id": "pennisetum",
-        "common_name": "Pennisetum",
-        "archetype": "grass",
-        "suitable_spaces": [
-            "outdoor"
-        ],
-        "light_needs": [
-            "full_sun"
-        ],
-        "water_need": "low",
-        "min_temp_c": -15,
-        "wind_tolerance": "high",
-        "toxicity": {
-            "pets": "unknown",
-            "humans": "unknown",
-            "source": null
-        },
-        "verified": false
-    },
-    {
-        "external_id": "peperoncino",
-        "common_name": "Peperoncino",
-        "archetype": "edible",
-        "suitable_spaces": [
-            "indoor",
-            "outdoor"
-        ],
-        "light_needs": [
-            "full_sun"
-        ],
-        "water_need": "medium",
-        "min_temp_c": 5,
-        "wind_tolerance": "low",
-        "toxicity": {
-            "pets": "unknown",
-            "humans": "unknown",
-            "source": null
-        },
-        "verified": false
-    },
-    {
-        "external_id": "pomodorino",
-        "common_name": "Pomodorino",
-        "archetype": "edible",
-        "suitable_spaces": [
-            "outdoor"
-        ],
-        "light_needs": [
-            "full_sun"
-        ],
-        "water_need": "high",
-        "min_temp_c": 5,
-        "wind_tolerance": "low",
-        "toxicity": {
-            "pets": "toxic",
-            "humans": "unknown",
-            "source": null
-        },
-        "verified": false
-    },
-    {
-        "external_id": "fragola",
-        "common_name": "Fragola",
-        "archetype": "edible",
-        "suitable_spaces": [
-            "outdoor"
-        ],
-        "light_needs": [
-            "full_sun",
-            "partial_shade"
-        ],
-        "water_need": "medium",
-        "min_temp_c": -15,
-        "wind_tolerance": "low",
-        "toxicity": {
-            "pets": "unknown",
-            "humans": "unknown",
-            "source": null
-        },
-        "verified": false
-    },
-    {
-        "external_id": "cappero",
-        "common_name": "Cappero",
-        "archetype": "edible",
-        "suitable_spaces": [
-            "outdoor"
-        ],
-        "light_needs": [
-            "full_sun"
-        ],
-        "water_need": "low",
-        "min_temp_c": -5,
-        "wind_tolerance": "high",
-        "toxicity": {
-            "pets": "unknown",
-            "humans": "unknown",
-            "source": null
-        },
-        "verified": false
+    "verified": false,
+    "scientific_name": "Salvia rosmarinus",
+    "care_data": {
+      "soil": "Terreno molto drenante e sabbioso, anche povero.",
+      "fertilizing": "Pochissimo: al massimo una volta in primavera.",
+      "repotting": "In vaso ogni 2-3 anni, in primavera.",
+      "watering_guide": "Controlla il terreno: annaffia solo quando è asciutto in profondità.",
+      "notes": "Teme i ristagni d'acqua più del freddo."
     }
+  },
+  {
+    "external_id": "lavanda",
+    "common_name": "Lavanda",
+    "archetype": "aromatic",
+    "suitable_spaces": [
+      "outdoor"
+    ],
+    "light_needs": [
+      "full_sun"
+    ],
+    "water_need": "low",
+    "min_temp_c": -15,
+    "wind_tolerance": "medium",
+    "toxicity": {
+      "pets": "toxic",
+      "humans": "unknown",
+      "source": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lavender"
+    },
+    "verified": false,
+    "scientific_name": "Lavandula angustifolia",
+    "care_data": {
+      "soil": "Terreno drenante, sabbioso e povero, meglio se leggermente calcareo.",
+      "fertilizing": "Poco o nulla: basta un leggero apporto in primavera.",
+      "repotting": "In vaso ogni 2-3 anni, in primavera.",
+      "watering_guide": "Controlla il terreno: annaffia solo quando è asciutto in profondità.",
+      "notes": "Una potatura leggera dopo la fioritura la mantiene compatta."
+    }
+  },
+  {
+    "external_id": "pothos",
+    "common_name": "Pothos",
+    "archetype": "foliage",
+    "suitable_spaces": [
+      "indoor"
+    ],
+    "light_needs": [
+      "partial_shade"
+    ],
+    "water_need": "medium",
+    "min_temp_c": 10,
+    "wind_tolerance": null,
+    "toxicity": {
+      "pets": "toxic",
+      "humans": "unknown",
+      "source": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/golden-pothos"
+    },
+    "verified": false,
+    "scientific_name": "Epipremnum aureum",
+    "care_data": {
+      "soil": "Terriccio universale leggero e ben drenante.",
+      "fertilizing": "Un concime liquido diluito ogni tanto in primavera ed estate.",
+      "repotting": "Ogni 1-2 anni, quando le radici riempiono il vaso.",
+      "watering_guide": "Controlla il terreno: annaffia quando lo strato superficiale è asciutto, senza lasciarlo mai a lungo secco.",
+      "notes": "Tollera poca luce ma cresce meglio con luce indiretta."
+    }
+  },
+  {
+    "external_id": "monstera",
+    "common_name": "Monstera",
+    "archetype": "foliage",
+    "suitable_spaces": [
+      "indoor"
+    ],
+    "light_needs": [
+      "partial_shade"
+    ],
+    "water_need": "medium",
+    "min_temp_c": 10,
+    "wind_tolerance": null,
+    "toxicity": {
+      "pets": "toxic",
+      "humans": "unknown",
+      "source": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/swiss-cheese-plant"
+    },
+    "verified": false,
+    "scientific_name": "Monstera deliciosa",
+    "care_data": {
+      "soil": "Terriccio ricco, soffice e ben drenante.",
+      "fertilizing": "Concime liquido diluito in primavera ed estate.",
+      "repotting": "Ogni 1-2 anni, in primavera.",
+      "watering_guide": "Controlla il terreno: annaffia quando lo strato superficiale è asciutto, senza lasciarlo mai a lungo secco.",
+      "notes": "Ama la luce brillante ma non il sole diretto sulle foglie."
+    }
+  },
+  {
+    "external_id": "aloe-vera",
+    "common_name": "Aloe vera",
+    "archetype": "succulent",
+    "suitable_spaces": [
+      "indoor",
+      "outdoor"
+    ],
+    "light_needs": [
+      "full_sun"
+    ],
+    "water_need": "low",
+    "min_temp_c": 5,
+    "wind_tolerance": "low",
+    "toxicity": {
+      "pets": "toxic",
+      "humans": "unknown",
+      "source": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/true-aloe"
+    },
+    "verified": false,
+    "scientific_name": "Aloe vera",
+    "care_data": {
+      "soil": "Terriccio per piante grasse, molto drenante.",
+      "fertilizing": "Pochissimo: una volta in primavera con concime per succulente.",
+      "repotting": "Ogni 2-3 anni, in primavera.",
+      "watering_guide": "Controlla il terreno: annaffia solo quando è asciutto in profondità.",
+      "notes": "D'inverno riduci molto le annaffiature."
+    }
+  },
+  {
+    "external_id": "salvia",
+    "common_name": "Salvia",
+    "archetype": "aromatic",
+    "suitable_spaces": [
+      "outdoor"
+    ],
+    "light_needs": [
+      "full_sun"
+    ],
+    "water_need": "low",
+    "min_temp_c": -15,
+    "wind_tolerance": "medium",
+    "toxicity": {
+      "pets": "non_toxic",
+      "humans": "unknown",
+      "source": "https://www.aspca.org/node/49541"
+    },
+    "verified": false,
+    "scientific_name": "Salvia officinalis",
+    "care_data": {
+      "soil": "Terreno drenante, anche povero.",
+      "fertilizing": "Poco: un apporto leggero in primavera.",
+      "repotting": "In vaso ogni 2-3 anni, in primavera.",
+      "watering_guide": "Controlla il terreno: annaffia solo quando è asciutto in profondità.",
+      "notes": "Una potatura a fine inverno la rinnova."
+    }
+  },
+  {
+    "external_id": "timo",
+    "common_name": "Timo",
+    "archetype": "aromatic",
+    "suitable_spaces": [
+      "outdoor"
+    ],
+    "light_needs": [
+      "full_sun"
+    ],
+    "water_need": "low",
+    "min_temp_c": -15,
+    "wind_tolerance": "medium",
+    "toxicity": {
+      "pets": "non_toxic",
+      "humans": "unknown",
+      "source": null
+    },
+    "verified": false,
+    "scientific_name": "Thymus vulgaris",
+    "care_data": {
+      "soil": "Terreno molto drenante, sabbioso e povero.",
+      "fertilizing": "Quasi nulla.",
+      "repotting": "In vaso ogni 2-3 anni, in primavera.",
+      "watering_guide": "Controlla il terreno: annaffia solo quando è asciutto in profondità.",
+      "notes": "Teme i ristagni."
+    }
+  },
+  {
+    "external_id": "origano",
+    "common_name": "Origano",
+    "archetype": "aromatic",
+    "suitable_spaces": [
+      "outdoor"
+    ],
+    "light_needs": [
+      "full_sun"
+    ],
+    "water_need": "low",
+    "min_temp_c": -15,
+    "wind_tolerance": "medium",
+    "toxicity": {
+      "pets": "unknown",
+      "humans": "unknown",
+      "source": null
+    },
+    "verified": false,
+    "scientific_name": "Origanum vulgare",
+    "care_data": {
+      "soil": "Terreno drenante, anche povero.",
+      "fertilizing": "Quasi nulla.",
+      "repotting": "In vaso ogni 2-3 anni, in primavera.",
+      "watering_guide": "Controlla il terreno: annaffia solo quando è asciutto in profondità.",
+      "notes": "Ricaccia dalla base dopo la potatura."
+    }
+  },
+  {
+    "external_id": "basilico",
+    "common_name": "Basilico",
+    "archetype": "aromatic",
+    "suitable_spaces": [
+      "indoor",
+      "outdoor"
+    ],
+    "light_needs": [
+      "full_sun"
+    ],
+    "water_need": "medium",
+    "min_temp_c": 5,
+    "wind_tolerance": "low",
+    "toxicity": {
+      "pets": "non_toxic",
+      "humans": "unknown",
+      "source": "https://www.aspca.org/node/49516"
+    },
+    "verified": false,
+    "scientific_name": "Ocimum basilicum",
+    "care_data": {
+      "soil": "Terriccio ricco e ben drenante.",
+      "fertilizing": "Concime liquido diluito ogni tanto durante la crescita.",
+      "repotting": "Di solito si coltiva come annuale: non serve rinvasare.",
+      "watering_guide": "Controlla il terreno: annaffia quando lo strato superficiale è asciutto, senza lasciarlo mai a lungo secco.",
+      "notes": "Teme il freddo; spunta le cime per farlo infoltire."
+    }
+  },
+  {
+    "external_id": "menta",
+    "common_name": "Menta",
+    "archetype": "aromatic",
+    "suitable_spaces": [
+      "outdoor"
+    ],
+    "light_needs": [
+      "full_sun",
+      "partial_shade"
+    ],
+    "water_need": "high",
+    "min_temp_c": -15,
+    "wind_tolerance": "medium",
+    "toxicity": {
+      "pets": "toxic",
+      "humans": "unknown",
+      "source": null
+    },
+    "verified": false,
+    "scientific_name": "Mentha × piperita",
+    "care_data": {
+      "soil": "Terreno ricco e fresco.",
+      "fertilizing": "Un apporto leggero in primavera.",
+      "repotting": "Ogni 1-2 anni: tende a invadere, meglio in vaso.",
+      "watering_guide": "Controlla il terreno: deve restare leggermente umido, mai zuppo.",
+      "notes": "Cresce bene anche in mezz'ombra."
+    }
+  },
+  {
+    "external_id": "prezzemolo",
+    "common_name": "Prezzemolo",
+    "archetype": "aromatic",
+    "suitable_spaces": [
+      "outdoor"
+    ],
+    "light_needs": [
+      "full_sun",
+      "partial_shade"
+    ],
+    "water_need": "medium",
+    "min_temp_c": -10,
+    "wind_tolerance": "low",
+    "toxicity": {
+      "pets": "toxic",
+      "humans": "unknown",
+      "source": null
+    },
+    "verified": false,
+    "scientific_name": "Petroselinum crispum",
+    "care_data": {
+      "soil": "Terriccio ricco e ben drenante.",
+      "fertilizing": "Concime leggero ogni tanto durante la crescita.",
+      "repotting": "Si coltiva come biennale: rinnova il vaso se invecchia.",
+      "watering_guide": "Controlla il terreno: annaffia quando lo strato superficiale è asciutto, senza lasciarlo mai a lungo secco.",
+      "notes": "Raccogli le foglie esterne per farlo ricrescere."
+    }
+  },
+  {
+    "external_id": "sedum",
+    "common_name": "Sedum",
+    "archetype": "succulent",
+    "suitable_spaces": [
+      "outdoor"
+    ],
+    "light_needs": [
+      "full_sun"
+    ],
+    "water_need": "low",
+    "min_temp_c": -15,
+    "wind_tolerance": "medium",
+    "toxicity": {
+      "pets": "unknown",
+      "humans": "unknown",
+      "source": null
+    },
+    "verified": false,
+    "scientific_name": "Sedum spp.",
+    "care_data": {
+      "soil": "Terreno molto drenante e povero.",
+      "fertilizing": "Quasi nulla.",
+      "repotting": "Raramente: ogni 3 anni o quando il vaso è pieno.",
+      "watering_guide": "Controlla il terreno: annaffia solo quando è asciutto in profondità.",
+      "notes": "Il nome scientifico è generico: dipende dalla specie."
+    }
+  },
+  {
+    "external_id": "semprevivo",
+    "common_name": "Semprevivo",
+    "archetype": "succulent",
+    "suitable_spaces": [
+      "outdoor"
+    ],
+    "light_needs": [
+      "full_sun"
+    ],
+    "water_need": "low",
+    "min_temp_c": -20,
+    "wind_tolerance": "high",
+    "toxicity": {
+      "pets": "unknown",
+      "humans": "unknown",
+      "source": null
+    },
+    "verified": false,
+    "scientific_name": "Sempervivum tectorum",
+    "care_data": {
+      "soil": "Terreno sabbioso e molto drenante.",
+      "fertilizing": "Nulla o quasi.",
+      "repotting": "Raramente: separa le nuove rosette quando il vaso è pieno.",
+      "watering_guide": "Controlla il terreno: annaffia solo quando è asciutto in profondità.",
+      "notes": "Si moltiplica da solo con i piccoli polloni."
+    }
+  },
+  {
+    "external_id": "echeveria",
+    "common_name": "Echeveria",
+    "archetype": "succulent",
+    "suitable_spaces": [
+      "indoor",
+      "outdoor"
+    ],
+    "light_needs": [
+      "full_sun",
+      "partial_shade"
+    ],
+    "water_need": "low",
+    "min_temp_c": 5,
+    "wind_tolerance": "low",
+    "toxicity": {
+      "pets": "non_toxic",
+      "humans": "unknown",
+      "source": null
+    },
+    "verified": false,
+    "scientific_name": "Echeveria elegans",
+    "care_data": {
+      "soil": "Terriccio per succulente, molto drenante.",
+      "fertilizing": "Pochissimo: una volta in primavera.",
+      "repotting": "Ogni 2 anni, in primavera.",
+      "watering_guide": "Controlla il terreno: annaffia solo quando è asciutto in profondità.",
+      "notes": "Evita di bagnare le rosette."
+    }
+  },
+  {
+    "external_id": "fico-d-india",
+    "common_name": "Fico d'India",
+    "archetype": "succulent",
+    "suitable_spaces": [
+      "outdoor"
+    ],
+    "light_needs": [
+      "full_sun"
+    ],
+    "water_need": "low",
+    "min_temp_c": -5,
+    "wind_tolerance": "high",
+    "toxicity": {
+      "pets": "unknown",
+      "humans": "unknown",
+      "source": null
+    },
+    "verified": false,
+    "scientific_name": "Opuntia ficus-indica",
+    "care_data": {
+      "soil": "Terreno sabbioso, molto drenante.",
+      "fertilizing": "Nulla o quasi.",
+      "repotting": "Raramente.",
+      "watering_guide": "Controlla il terreno: annaffia solo quando è asciutto in profondità.",
+      "notes": "Attenzione alle spine."
+    }
+  },
+  {
+    "external_id": "geranio",
+    "common_name": "Geranio",
+    "archetype": "flower",
+    "suitable_spaces": [
+      "indoor",
+      "outdoor"
+    ],
+    "light_needs": [
+      "full_sun",
+      "partial_shade"
+    ],
+    "water_need": "medium",
+    "min_temp_c": 1,
+    "wind_tolerance": "medium",
+    "toxicity": {
+      "pets": "toxic",
+      "humans": "unknown",
+      "source": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/geranium"
+    },
+    "verified": false,
+    "scientific_name": "Pelargonium × hortorum",
+    "care_data": {
+      "soil": "Terriccio universale ben drenante.",
+      "fertilizing": "Concime per piante fiorite ogni tanto durante la fioritura.",
+      "repotting": "Ogni anno o due, in primavera.",
+      "watering_guide": "Controlla il terreno: annaffia solo quando è asciutto in profondità.",
+      "notes": "Togli i fiori appassiti per stimolare nuove fioriture."
+    }
+  },
+  {
+    "external_id": "petunia",
+    "common_name": "Petunia",
+    "archetype": "flower",
+    "suitable_spaces": [
+      "outdoor"
+    ],
+    "light_needs": [
+      "full_sun"
+    ],
+    "water_need": "medium",
+    "min_temp_c": 1,
+    "wind_tolerance": "low",
+    "toxicity": {
+      "pets": "non_toxic",
+      "humans": "unknown",
+      "source": null
+    },
+    "verified": false,
+    "scientific_name": "Petunia × hybrida",
+    "care_data": {
+      "soil": "Terriccio ricco e ben drenante.",
+      "fertilizing": "Concime per piante fiorite con regolarità durante la fioritura.",
+      "repotting": "Di solito si coltiva come annuale.",
+      "watering_guide": "Controlla il terreno: annaffia quando lo strato superficiale è asciutto, senza lasciarlo mai a lungo secco.",
+      "notes": "Togli i fiori appassiti."
+    }
+  },
+  {
+    "external_id": "gazania",
+    "common_name": "Gazania",
+    "archetype": "flower",
+    "suitable_spaces": [
+      "outdoor"
+    ],
+    "light_needs": [
+      "full_sun"
+    ],
+    "water_need": "low",
+    "min_temp_c": -5,
+    "wind_tolerance": "medium",
+    "toxicity": {
+      "pets": "unknown",
+      "humans": "unknown",
+      "source": null
+    },
+    "verified": false,
+    "scientific_name": "Gazania rigens",
+    "care_data": {
+      "soil": "Terreno drenante, anche povero.",
+      "fertilizing": "Poco.",
+      "repotting": "Di solito si coltiva come annuale o in vaso ogni 2 anni.",
+      "watering_guide": "Controlla il terreno: annaffia solo quando è asciutto in profondità.",
+      "notes": "I fiori si aprono con il sole."
+    }
+  },
+  {
+    "external_id": "verbena",
+    "common_name": "Verbena",
+    "archetype": "flower",
+    "suitable_spaces": [
+      "outdoor"
+    ],
+    "light_needs": [
+      "full_sun"
+    ],
+    "water_need": "medium",
+    "min_temp_c": -5,
+    "wind_tolerance": "medium",
+    "toxicity": {
+      "pets": "unknown",
+      "humans": "unknown",
+      "source": null
+    },
+    "verified": false,
+    "scientific_name": "Verbena spp.",
+    "care_data": {
+      "soil": "Terreno drenante.",
+      "fertilizing": "Concime per piante fiorite ogni tanto.",
+      "repotting": "Di solito si coltiva come annuale.",
+      "watering_guide": "Controlla il terreno: annaffia quando lo strato superficiale è asciutto, senza lasciarlo mai a lungo secco.",
+      "notes": "Il nome scientifico è generico: dipende dalla varietà."
+    }
+  },
+  {
+    "external_id": "echinacea",
+    "common_name": "Echinacea",
+    "archetype": "flower",
+    "suitable_spaces": [
+      "outdoor"
+    ],
+    "light_needs": [
+      "full_sun"
+    ],
+    "water_need": "medium",
+    "min_temp_c": -20,
+    "wind_tolerance": "medium",
+    "toxicity": {
+      "pets": "non_toxic",
+      "humans": "unknown",
+      "source": null
+    },
+    "verified": false,
+    "scientific_name": "Echinacea purpurea",
+    "care_data": {
+      "soil": "Terreno ben drenante, anche povero.",
+      "fertilizing": "Poco: un apporto in primavera.",
+      "repotting": "Ogni 2-3 anni, in primavera.",
+      "watering_guide": "Controlla il terreno: annaffia quando lo strato superficiale è asciutto, senza lasciarlo mai a lungo secco.",
+      "notes": "Lascia i capolini secchi in inverno per gli insetti."
+    }
+  },
+  {
+    "external_id": "margherita",
+    "common_name": "Margherita",
+    "archetype": "flower",
+    "suitable_spaces": [
+      "outdoor"
+    ],
+    "light_needs": [
+      "full_sun",
+      "partial_shade"
+    ],
+    "water_need": "medium",
+    "min_temp_c": -15,
+    "wind_tolerance": "medium",
+    "toxicity": {
+      "pets": "toxic",
+      "humans": "unknown",
+      "source": null
+    },
+    "verified": false,
+    "scientific_name": "Leucanthemum vulgare",
+    "care_data": {
+      "soil": "Terreno ben drenante.",
+      "fertilizing": "Poco: un apporto in primavera.",
+      "repotting": "Ogni 2-3 anni.",
+      "watering_guide": "Controlla il terreno: annaffia quando lo strato superficiale è asciutto, senza lasciarlo mai a lungo secco.",
+      "notes": "Assunto Leucanthemum vulgare: da verificare."
+    }
+  },
+  {
+    "external_id": "agapanto",
+    "common_name": "Agapanto",
+    "archetype": "flower",
+    "suitable_spaces": [
+      "outdoor"
+    ],
+    "light_needs": [
+      "full_sun"
+    ],
+    "water_need": "medium",
+    "min_temp_c": -5,
+    "wind_tolerance": "medium",
+    "toxicity": {
+      "pets": "toxic",
+      "humans": "unknown",
+      "source": null
+    },
+    "verified": false,
+    "scientific_name": "Agapanthus praecox",
+    "care_data": {
+      "soil": "Terriccio ricco e ben drenante.",
+      "fertilizing": "Concime per piante fiorite in primavera ed estate.",
+      "repotting": "Raramente: fiorisce meglio con le radici un po' strette.",
+      "watering_guide": "Controlla il terreno: annaffia quando lo strato superficiale è asciutto, senza lasciarlo mai a lungo secco.",
+      "notes": "In inverno ripara dal gelo."
+    }
+  },
+  {
+    "external_id": "orchidea-phalaenopsis",
+    "common_name": "Orchidea (Phalaenopsis)",
+    "archetype": "flower",
+    "suitable_spaces": [
+      "indoor"
+    ],
+    "light_needs": [
+      "partial_shade"
+    ],
+    "water_need": "medium",
+    "min_temp_c": 15,
+    "wind_tolerance": null,
+    "toxicity": {
+      "pets": "non_toxic",
+      "humans": "unknown",
+      "source": "https://www.aspca.org/node/5240"
+    },
+    "verified": false,
+    "scientific_name": "Phalaenopsis spp.",
+    "care_data": {
+      "soil": "Substrato specifico per orchidee (corteccia), mai terriccio comune.",
+      "fertilizing": "Concime specifico per orchidee, diluito.",
+      "repotting": "Ogni 2 anni, dopo la fioritura.",
+      "watering_guide": "Controlla le radici e il substrato: annaffia quando è asciutto, non lasciare acqua stagnante nel sottovaso.",
+      "notes": "Evita l'acqua dentro il centro delle foglie."
+    }
+  },
+  {
+    "external_id": "oleandro",
+    "common_name": "Oleandro",
+    "archetype": "shrub",
+    "suitable_spaces": [
+      "outdoor"
+    ],
+    "light_needs": [
+      "full_sun"
+    ],
+    "water_need": "medium",
+    "min_temp_c": -5,
+    "wind_tolerance": "high",
+    "toxicity": {
+      "pets": "toxic",
+      "humans": "toxic",
+      "source": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/oleander ; https://www.rhs.org.uk/plants/98456/nerium-oleander/details"
+    },
+    "verified": false,
+    "scientific_name": "Nerium oleander",
+    "care_data": {
+      "soil": "Terreno ben drenante.",
+      "fertilizing": "Concime per piante fiorite in primavera ed estate.",
+      "repotting": "Ogni 2-3 anni, in primavera.",
+      "watering_guide": "Controlla il terreno: annaffia quando lo strato superficiale è asciutto, senza lasciarlo mai a lungo secco.",
+      "notes": "Tutte le parti sono tossiche: usa i guanti per potarlo."
+    }
+  },
+  {
+    "external_id": "ortensia",
+    "common_name": "Ortensia",
+    "archetype": "shrub",
+    "suitable_spaces": [
+      "outdoor"
+    ],
+    "light_needs": [
+      "full_sun",
+      "partial_shade"
+    ],
+    "water_need": "high",
+    "min_temp_c": -15,
+    "wind_tolerance": "low",
+    "toxicity": {
+      "pets": "toxic",
+      "humans": "unknown",
+      "source": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hydrangea"
+    },
+    "verified": false,
+    "scientific_name": "Hydrangea macrophylla",
+    "care_data": {
+      "soil": "Terreno acido, ricco e fresco.",
+      "fertilizing": "Concime per piante acidofile in primavera.",
+      "repotting": "Ogni 2 anni, in primavera.",
+      "watering_guide": "Controlla il terreno: deve restare fresco; d'estate può servire spesso.",
+      "notes": "Soffre il sole forte nelle ore calde."
+    }
+  },
+  {
+    "external_id": "rosa",
+    "common_name": "Rosa",
+    "archetype": "shrub",
+    "suitable_spaces": [
+      "outdoor"
+    ],
+    "light_needs": [
+      "full_sun"
+    ],
+    "water_need": "medium",
+    "min_temp_c": -15,
+    "wind_tolerance": "medium",
+    "toxicity": {
+      "pets": "non_toxic",
+      "humans": "unknown",
+      "source": null
+    },
+    "verified": false,
+    "scientific_name": "Rosa spp.",
+    "care_data": {
+      "soil": "Terreno ricco e ben drenante.",
+      "fertilizing": "Concime per rose in primavera e dopo la prima fioritura.",
+      "repotting": "In vaso ogni 2-3 anni.",
+      "watering_guide": "Controlla il terreno: annaffia quando lo strato superficiale è asciutto, senza lasciarlo mai a lungo secco.",
+      "notes": "Una potatura a fine inverno stimola la fioritura."
+    }
+  },
+  {
+    "external_id": "camelia",
+    "common_name": "Camelia",
+    "archetype": "shrub",
+    "suitable_spaces": [
+      "outdoor"
+    ],
+    "light_needs": [
+      "partial_shade"
+    ],
+    "water_need": "medium",
+    "min_temp_c": -10,
+    "wind_tolerance": "low",
+    "toxicity": {
+      "pets": "non_toxic",
+      "humans": "unknown",
+      "source": null
+    },
+    "verified": false,
+    "scientific_name": "Camellia japonica",
+    "care_data": {
+      "soil": "Terreno acido, ricco e ben drenante.",
+      "fertilizing": "Concime per piante acidofile dopo la fioritura.",
+      "repotting": "Ogni 2-3 anni, dopo la fioritura.",
+      "watering_guide": "Controlla il terreno: deve restare leggermente umido, mai zuppo.",
+      "notes": "Non spostarla quando ha i boccioli."
+    }
+  },
+  {
+    "external_id": "pittosporo",
+    "common_name": "Pittosporo",
+    "archetype": "shrub",
+    "suitable_spaces": [
+      "outdoor"
+    ],
+    "light_needs": [
+      "full_sun",
+      "partial_shade"
+    ],
+    "water_need": "medium",
+    "min_temp_c": -5,
+    "wind_tolerance": "high",
+    "toxicity": {
+      "pets": "unknown",
+      "humans": "unknown",
+      "source": null
+    },
+    "verified": false,
+    "scientific_name": "Pittosporum tobira",
+    "care_data": {
+      "soil": "Terreno ben drenante.",
+      "fertilizing": "Concime una volta in primavera.",
+      "repotting": "Ogni 2-3 anni.",
+      "watering_guide": "Controlla il terreno: annaffia quando lo strato superficiale è asciutto, senza lasciarlo mai a lungo secco.",
+      "notes": "Si adatta bene alla potatura."
+    }
+  },
+  {
+    "external_id": "alloro",
+    "common_name": "Alloro",
+    "archetype": "shrub",
+    "suitable_spaces": [
+      "outdoor"
+    ],
+    "light_needs": [
+      "full_sun",
+      "partial_shade"
+    ],
+    "water_need": "low",
+    "min_temp_c": -10,
+    "wind_tolerance": "medium",
+    "toxicity": {
+      "pets": "toxic",
+      "humans": "unknown",
+      "source": null
+    },
+    "verified": false,
+    "scientific_name": "Laurus nobilis",
+    "care_data": {
+      "soil": "Terreno ben drenante.",
+      "fertilizing": "Poco: una volta in primavera.",
+      "repotting": "Ogni 2-3 anni.",
+      "watering_guide": "Controlla il terreno: annaffia solo quando è asciutto in profondità.",
+      "notes": "Cresce lento."
+    }
+  },
+  {
+    "external_id": "ibisco",
+    "common_name": "Ibisco",
+    "archetype": "shrub",
+    "suitable_spaces": [
+      "outdoor"
+    ],
+    "light_needs": [
+      "full_sun"
+    ],
+    "water_need": "medium",
+    "min_temp_c": -20,
+    "wind_tolerance": "medium",
+    "toxicity": {
+      "pets": "toxic",
+      "humans": "unknown",
+      "source": null
+    },
+    "verified": false,
+    "scientific_name": "Hibiscus syriacus",
+    "care_data": {
+      "soil": "Terreno ricco e ben drenante.",
+      "fertilizing": "Concime per piante fiorite in primavera ed estate.",
+      "repotting": "Ogni 2 anni, in primavera.",
+      "watering_guide": "Controlla il terreno: annaffia quando lo strato superficiale è asciutto, senza lasciarlo mai a lungo secco.",
+      "notes": "Assunto Hibiscus syriacus: da verificare."
+    }
+  },
+  {
+    "external_id": "lantana",
+    "common_name": "Lantana",
+    "archetype": "shrub",
+    "suitable_spaces": [
+      "outdoor"
+    ],
+    "light_needs": [
+      "full_sun"
+    ],
+    "water_need": "low",
+    "min_temp_c": -5,
+    "wind_tolerance": "medium",
+    "toxicity": {
+      "pets": "toxic",
+      "humans": "unknown",
+      "source": null
+    },
+    "verified": false,
+    "scientific_name": "Lantana camara",
+    "care_data": {
+      "soil": "Terreno ben drenante.",
+      "fertilizing": "Concime per piante fiorite ogni tanto.",
+      "repotting": "Ogni 2 anni.",
+      "watering_guide": "Controlla il terreno: annaffia solo quando è asciutto in profondità.",
+      "notes": "Tende a produrre bacche: toglile."
+    }
+  },
+  {
+    "external_id": "gelsomino-rincospermo",
+    "common_name": "Gelsomino rincospermo",
+    "archetype": "climber",
+    "suitable_spaces": [
+      "outdoor"
+    ],
+    "light_needs": [
+      "full_sun",
+      "partial_shade"
+    ],
+    "water_need": "medium",
+    "min_temp_c": -5,
+    "wind_tolerance": "medium",
+    "toxicity": {
+      "pets": "unknown",
+      "humans": "unknown",
+      "source": null
+    },
+    "verified": false,
+    "scientific_name": "Trachelospermum jasminoides",
+    "care_data": {
+      "soil": "Terreno ricco e ben drenante.",
+      "fertilizing": "Concime in primavera.",
+      "repotting": "Ogni 2-3 anni.",
+      "watering_guide": "Controlla il terreno: annaffia quando lo strato superficiale è asciutto, senza lasciarlo mai a lungo secco.",
+      "notes": "Ha bisogno di un sostegno su cui arrampicarsi."
+    }
+  },
+  {
+    "external_id": "edera",
+    "common_name": "Edera",
+    "archetype": "climber",
+    "suitable_spaces": [
+      "outdoor"
+    ],
+    "light_needs": [
+      "shade",
+      "partial_shade"
+    ],
+    "water_need": "medium",
+    "min_temp_c": -15,
+    "wind_tolerance": "high",
+    "toxicity": {
+      "pets": "toxic",
+      "humans": "unknown",
+      "source": null
+    },
+    "verified": false,
+    "scientific_name": "Hedera helix",
+    "care_data": {
+      "soil": "Terreno ricco e ben drenante.",
+      "fertilizing": "Poco: una volta in primavera.",
+      "repotting": "Ogni 2 anni.",
+      "watering_guide": "Controlla il terreno: annaffia quando lo strato superficiale è asciutto, senza lasciarlo mai a lungo secco.",
+      "notes": "Cresce anche in zone ombreggiate."
+    }
+  },
+  {
+    "external_id": "bougainvillea",
+    "common_name": "Bougainvillea",
+    "archetype": "climber",
+    "suitable_spaces": [
+      "outdoor"
+    ],
+    "light_needs": [
+      "full_sun"
+    ],
+    "water_need": "low",
+    "min_temp_c": 3,
+    "wind_tolerance": "low",
+    "toxicity": {
+      "pets": "unknown",
+      "humans": "unknown",
+      "source": null
+    },
+    "verified": false,
+    "scientific_name": "Bougainvillea glabra",
+    "care_data": {
+      "soil": "Terreno ben drenante.",
+      "fertilizing": "Concime per piante fiorite in primavera ed estate.",
+      "repotting": "Raramente: fiorisce meglio con le radici un po' strette.",
+      "watering_guide": "Controlla il terreno: annaffia solo quando è asciutto in profondità.",
+      "notes": "Il freddo la danneggia: ripara in inverno."
+    }
+  },
+  {
+    "external_id": "limone-in-vaso",
+    "common_name": "Limone in vaso",
+    "archetype": "tree",
+    "suitable_spaces": [
+      "indoor",
+      "outdoor"
+    ],
+    "light_needs": [
+      "full_sun"
+    ],
+    "water_need": "medium",
+    "min_temp_c": 1,
+    "wind_tolerance": "medium",
+    "toxicity": {
+      "pets": "toxic",
+      "humans": "unknown",
+      "source": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/lemon"
+    },
+    "verified": false,
+    "scientific_name": "Citrus × limon",
+    "care_data": {
+      "soil": "Terriccio per agrumi, ben drenante.",
+      "fertilizing": "Concime specifico per agrumi in primavera ed estate.",
+      "repotting": "Ogni 2-3 anni, in primavera.",
+      "watering_guide": "Controlla il terreno: annaffia quando lo strato superficiale è asciutto, senza lasciarlo mai a lungo secco.",
+      "notes": "D'inverno ripara dal gelo."
+    }
+  },
+  {
+    "external_id": "ulivo",
+    "common_name": "Ulivo",
+    "archetype": "tree",
+    "suitable_spaces": [
+      "outdoor"
+    ],
+    "light_needs": [
+      "full_sun"
+    ],
+    "water_need": "low",
+    "min_temp_c": -8,
+    "wind_tolerance": "high",
+    "toxicity": {
+      "pets": "non_toxic",
+      "humans": "unknown",
+      "source": null
+    },
+    "verified": false,
+    "scientific_name": "Olea europaea",
+    "care_data": {
+      "soil": "Terreno ben drenante, anche povero.",
+      "fertilizing": "Poco: una volta in primavera.",
+      "repotting": "In vaso ogni 3 anni.",
+      "watering_guide": "Controlla il terreno: annaffia solo quando è asciutto in profondità.",
+      "notes": "Tollera bene la siccità una volta cresciuto."
+    }
+  },
+  {
+    "external_id": "acero-giapponese",
+    "common_name": "Acero giapponese",
+    "archetype": "tree",
+    "suitable_spaces": [
+      "outdoor"
+    ],
+    "light_needs": [
+      "partial_shade"
+    ],
+    "water_need": "medium",
+    "min_temp_c": -15,
+    "wind_tolerance": "low",
+    "toxicity": {
+      "pets": "non_toxic",
+      "humans": "unknown",
+      "source": null
+    },
+    "verified": false,
+    "scientific_name": "Acer palmatum",
+    "care_data": {
+      "soil": "Terreno acido, fresco e ben drenante.",
+      "fertilizing": "Concime leggero in primavera.",
+      "repotting": "Ogni 2-3 anni, a fine inverno.",
+      "watering_guide": "Controlla il terreno: deve restare leggermente umido, mai zuppo.",
+      "notes": "Le foglie si bruciano con vento e sole forte."
+    }
+  },
+  {
+    "external_id": "ficus",
+    "common_name": "Ficus",
+    "archetype": "tree",
+    "suitable_spaces": [
+      "indoor",
+      "outdoor"
+    ],
+    "light_needs": [
+      "full_sun",
+      "partial_shade"
+    ],
+    "water_need": "medium",
+    "min_temp_c": 5,
+    "wind_tolerance": "low",
+    "toxicity": {
+      "pets": "toxic",
+      "humans": "unknown",
+      "source": "https://www.aspca.org/node/5512"
+    },
+    "verified": false,
+    "scientific_name": "Ficus benjamina",
+    "care_data": {
+      "soil": "Terriccio universale ben drenante.",
+      "fertilizing": "Concime liquido diluito in primavera ed estate.",
+      "repotting": "Ogni 2 anni, in primavera.",
+      "watering_guide": "Controlla il terreno: annaffia quando lo strato superficiale è asciutto, senza lasciarlo mai a lungo secco.",
+      "notes": "Non amano gli spostamenti: possono perdere foglie. Assunto Ficus benjamina."
+    }
+  },
+  {
+    "external_id": "mandarino-cinese",
+    "common_name": "Mandarino cinese",
+    "archetype": "tree",
+    "suitable_spaces": [
+      "indoor",
+      "outdoor"
+    ],
+    "light_needs": [
+      "full_sun"
+    ],
+    "water_need": "medium",
+    "min_temp_c": -2,
+    "wind_tolerance": "low",
+    "toxicity": {
+      "pets": "toxic",
+      "humans": "unknown",
+      "source": null
+    },
+    "verified": false,
+    "scientific_name": "Citrus × microcarpa",
+    "care_data": {
+      "soil": "Terriccio per agrumi, ben drenante.",
+      "fertilizing": "Concime per agrumi in primavera ed estate.",
+      "repotting": "Ogni 2 anni, in primavera.",
+      "watering_guide": "Controlla il terreno: annaffia quando lo strato superficiale è asciutto, senza lasciarlo mai a lungo secco.",
+      "notes": "Assunto Citrus × microcarpa: da verificare."
+    }
+  },
+  {
+    "external_id": "hosta",
+    "common_name": "Hosta",
+    "archetype": "foliage",
+    "suitable_spaces": [
+      "outdoor"
+    ],
+    "light_needs": [
+      "shade",
+      "partial_shade"
+    ],
+    "water_need": "high",
+    "min_temp_c": -20,
+    "wind_tolerance": "low",
+    "toxicity": {
+      "pets": "toxic",
+      "humans": "unknown",
+      "source": null
+    },
+    "verified": false,
+    "scientific_name": "Hosta spp.",
+    "care_data": {
+      "soil": "Terreno ricco, fresco e ben drenante.",
+      "fertilizing": "Concime in primavera.",
+      "repotting": "Ogni 3-4 anni dividendo il cespo.",
+      "watering_guide": "Controlla il terreno: deve restare leggermente umido, mai zuppo.",
+      "notes": "Teme il sole diretto."
+    }
+  },
+  {
+    "external_id": "felce",
+    "common_name": "Felce",
+    "archetype": "foliage",
+    "suitable_spaces": [
+      "indoor",
+      "outdoor"
+    ],
+    "light_needs": [
+      "shade",
+      "partial_shade"
+    ],
+    "water_need": "high",
+    "min_temp_c": 10,
+    "wind_tolerance": "low",
+    "toxicity": {
+      "pets": "non_toxic",
+      "humans": "unknown",
+      "source": null
+    },
+    "verified": false,
+    "scientific_name": "Nephrolepis exaltata",
+    "care_data": {
+      "soil": "Terriccio leggero e ricco di humus.",
+      "fertilizing": "Concime liquido diluito in primavera ed estate.",
+      "repotting": "Ogni 1-2 anni.",
+      "watering_guide": "Controlla il terreno: deve restare leggermente umido, mai zuppo.",
+      "notes": "Ama l'aria umida. Assunto Nephrolepis exaltata."
+    }
+  },
+  {
+    "external_id": "aspidistra",
+    "common_name": "Aspidistra",
+    "archetype": "foliage",
+    "suitable_spaces": [
+      "indoor",
+      "outdoor"
+    ],
+    "light_needs": [
+      "shade",
+      "partial_shade"
+    ],
+    "water_need": "low",
+    "min_temp_c": -5,
+    "wind_tolerance": "low",
+    "toxicity": {
+      "pets": "non_toxic",
+      "humans": "unknown",
+      "source": null
+    },
+    "verified": false,
+    "scientific_name": "Aspidistra elatior",
+    "care_data": {
+      "soil": "Terriccio universale ben drenante.",
+      "fertilizing": "Poco: concime diluito ogni tanto in primavera.",
+      "repotting": "Raramente, ogni 3-4 anni.",
+      "watering_guide": "Controlla il terreno: annaffia solo quando è asciutto in profondità.",
+      "notes": "Molto resistente anche in poca luce."
+    }
+  },
+  {
+    "external_id": "strelitzia",
+    "common_name": "Strelitzia",
+    "archetype": "foliage",
+    "suitable_spaces": [
+      "indoor",
+      "outdoor"
+    ],
+    "light_needs": [
+      "full_sun",
+      "partial_shade"
+    ],
+    "water_need": "medium",
+    "min_temp_c": 10,
+    "wind_tolerance": "medium",
+    "toxicity": {
+      "pets": "toxic",
+      "humans": "unknown",
+      "source": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bird-paradise-flower"
+    },
+    "verified": false,
+    "scientific_name": "Strelitzia reginae",
+    "care_data": {
+      "soil": "Terriccio ricco e ben drenante.",
+      "fertilizing": "Concime in primavera ed estate.",
+      "repotting": "Raramente: fiorisce meglio con le radici un po' strette.",
+      "watering_guide": "Controlla il terreno: annaffia quando lo strato superficiale è asciutto, senza lasciarlo mai a lungo secco.",
+      "notes": "Ama la luce intensa."
+    }
+  },
+  {
+    "external_id": "coleus",
+    "common_name": "Coleus",
+    "archetype": "foliage",
+    "suitable_spaces": [
+      "indoor",
+      "outdoor"
+    ],
+    "light_needs": [
+      "partial_shade",
+      "full_sun"
+    ],
+    "water_need": "medium",
+    "min_temp_c": 5,
+    "wind_tolerance": "low",
+    "toxicity": {
+      "pets": "toxic",
+      "humans": "unknown",
+      "source": null
+    },
+    "verified": false,
+    "scientific_name": "Plectranthus scutellarioides",
+    "care_data": {
+      "soil": "Terriccio ricco e ben drenante.",
+      "fertilizing": "Concime liquido diluito durante la crescita.",
+      "repotting": "Spesso si coltiva come annuale.",
+      "watering_guide": "Controlla il terreno: annaffia quando lo strato superficiale è asciutto, senza lasciarlo mai a lungo secco.",
+      "notes": "Pizzica le cime per farlo infoltire."
+    }
+  },
+  {
+    "external_id": "sansevieria",
+    "common_name": "Sansevieria",
+    "archetype": "foliage",
+    "suitable_spaces": [
+      "indoor",
+      "outdoor"
+    ],
+    "light_needs": [
+      "full_sun",
+      "partial_shade"
+    ],
+    "water_need": "low",
+    "min_temp_c": 5,
+    "wind_tolerance": "low",
+    "toxicity": {
+      "pets": "toxic",
+      "humans": "unknown",
+      "source": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/snake-plant"
+    },
+    "verified": false,
+    "scientific_name": "Dracaena trifasciata",
+    "care_data": {
+      "soil": "Terriccio per succulente, molto drenante.",
+      "fertilizing": "Pochissimo: una volta in primavera.",
+      "repotting": "Raramente: ogni 3 anni.",
+      "watering_guide": "Controlla il terreno: annaffia solo quando è asciutto in profondità.",
+      "notes": "Molto resistente anche in poca luce."
+    }
+  },
+  {
+    "external_id": "pennisetum",
+    "common_name": "Pennisetum",
+    "archetype": "grass",
+    "suitable_spaces": [
+      "outdoor"
+    ],
+    "light_needs": [
+      "full_sun"
+    ],
+    "water_need": "low",
+    "min_temp_c": -15,
+    "wind_tolerance": "high",
+    "toxicity": {
+      "pets": "unknown",
+      "humans": "unknown",
+      "source": null
+    },
+    "verified": false,
+    "scientific_name": "Pennisetum setaceum",
+    "care_data": {
+      "soil": "Terreno drenante.",
+      "fertilizing": "Poco.",
+      "repotting": "Raramente.",
+      "watering_guide": "Controlla il terreno: annaffia solo quando è asciutto in profondità.",
+      "notes": "Taglia le spighe secche a fine inverno."
+    }
+  },
+  {
+    "external_id": "peperoncino",
+    "common_name": "Peperoncino",
+    "archetype": "edible",
+    "suitable_spaces": [
+      "indoor",
+      "outdoor"
+    ],
+    "light_needs": [
+      "full_sun"
+    ],
+    "water_need": "medium",
+    "min_temp_c": 5,
+    "wind_tolerance": "low",
+    "toxicity": {
+      "pets": "unknown",
+      "humans": "unknown",
+      "source": null
+    },
+    "verified": false,
+    "scientific_name": "Capsicum annuum",
+    "care_data": {
+      "soil": "Terriccio ricco e ben drenante.",
+      "fertilizing": "Concime per ortaggi da frutto durante la fioritura.",
+      "repotting": "Di solito si coltiva come annuale.",
+      "watering_guide": "Controlla il terreno: annaffia quando lo strato superficiale è asciutto, senza lasciarlo mai a lungo secco.",
+      "notes": "Raccogli i frutti quando sono maturi."
+    }
+  },
+  {
+    "external_id": "pomodorino",
+    "common_name": "Pomodorino",
+    "archetype": "edible",
+    "suitable_spaces": [
+      "outdoor"
+    ],
+    "light_needs": [
+      "full_sun"
+    ],
+    "water_need": "high",
+    "min_temp_c": 5,
+    "wind_tolerance": "low",
+    "toxicity": {
+      "pets": "toxic",
+      "humans": "unknown",
+      "source": null
+    },
+    "verified": false,
+    "scientific_name": "Solanum lycopersicum",
+    "care_data": {
+      "soil": "Terriccio ricco e ben drenante.",
+      "fertilizing": "Concime per ortaggi da frutto durante la crescita.",
+      "repotting": "Annuale: non si rinvasa.",
+      "watering_guide": "Controlla il terreno: ha bisogno di acqua regolare, ma mai a ristagno.",
+      "notes": "Ha bisogno di un sostegno."
+    }
+  },
+  {
+    "external_id": "fragola",
+    "common_name": "Fragola",
+    "archetype": "edible",
+    "suitable_spaces": [
+      "outdoor"
+    ],
+    "light_needs": [
+      "full_sun",
+      "partial_shade"
+    ],
+    "water_need": "medium",
+    "min_temp_c": -15,
+    "wind_tolerance": "low",
+    "toxicity": {
+      "pets": "unknown",
+      "humans": "unknown",
+      "source": null
+    },
+    "verified": false,
+    "scientific_name": "Fragaria × ananassa",
+    "care_data": {
+      "soil": "Terriccio ricco e ben drenante.",
+      "fertilizing": "Concime per piccoli frutti dopo la fioritura.",
+      "repotting": "Rinnova le piante ogni 2-3 anni.",
+      "watering_guide": "Controlla il terreno: annaffia quando lo strato superficiale è asciutto, senza lasciarlo mai a lungo secco.",
+      "notes": "Evita di bagnare i frutti."
+    }
+  },
+  {
+    "external_id": "cappero",
+    "common_name": "Cappero",
+    "archetype": "edible",
+    "suitable_spaces": [
+      "outdoor"
+    ],
+    "light_needs": [
+      "full_sun"
+    ],
+    "water_need": "low",
+    "min_temp_c": -5,
+    "wind_tolerance": "high",
+    "toxicity": {
+      "pets": "unknown",
+      "humans": "unknown",
+      "source": null
+    },
+    "verified": false,
+    "scientific_name": "Capparis spinosa",
+    "care_data": {
+      "soil": "Terreno molto drenante e sabbioso.",
+      "fertilizing": "Quasi nulla.",
+      "repotting": "Raramente.",
+      "watering_guide": "Controlla il terreno: annaffia solo quando è asciutto in profondità.",
+      "notes": "Teme i ristagni."
+    }
+  }
 ]
