@@ -1,8 +1,8 @@
-def register(client, email="gessy@example.com", password="password123"):
+def register(client, email="gessy@example.com", password="Verde&Rosa-2026"):
     return client.post("/auth/register", json={"email": email, "password": password})
 
 
-def auth_headers(client, email="gessy@example.com", password="password123"):
+def auth_headers(client, email="gessy@example.com", password="Verde&Rosa-2026"):
     register(client, email, password)
     res = client.post("/auth/login", json={"email": email, "password": password})
     return {"Authorization": f"Bearer {res.json()['access_token']}"}
@@ -32,7 +32,7 @@ def test_register_invalid_email(client):
 
 def test_login_ok(client):
     register(client)
-    res = client.post("/auth/login", json={"email": "gessy@example.com", "password": "password123"})
+    res = client.post("/auth/login", json={"email": "gessy@example.com", "password": "Verde&Rosa-2026"})
     assert res.status_code == 200
     assert res.json()["token_type"] == "bearer"
 
@@ -64,3 +64,13 @@ def test_patch_onboarding(client):
     assert res.status_code == 200
     assert res.json()["onboarding_completed"] is True
     assert client.get("/auth/me", headers=headers).json()["onboarding_completed"] is True
+
+import pytest
+
+
+@pytest.mark.parametrize(
+    "password",
+    ["password123", "12345678aA!", "Password123!", "gessy!Verde#47x", "senzamaiuscole1!"],
+)
+def test_register_password_debole(client, password):
+    assert register(client, password=password).status_code == 422

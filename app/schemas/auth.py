@@ -1,11 +1,18 @@
 import uuid
 
-from pydantic import BaseModel, ConfigDict, EmailStr, Field
+from pydantic import BaseModel, ConfigDict, EmailStr, Field, model_validator
+
+from app.core.password_policy import validate_password
 
 
 class UserCreate(BaseModel):
     email: EmailStr
     password: str = Field(min_length=8, max_length=128)
+
+    @model_validator(mode="after")
+    def password_sicura(self):
+        validate_password(self.password, str(self.email))
+        return self
 
 
 class UserLogin(BaseModel):

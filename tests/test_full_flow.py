@@ -8,7 +8,7 @@ from tests.test_project_plants import make_plant
 
 def test_full_user_journey(client):
     # 1. Registrazione e login
-    credentials = {"email": "gessy@example.com", "password": "password1234"}
+    credentials = {"email": "gessy@example.com", "password": "Verde&Rosa-2026"}
     assert client.post("/auth/register", json=credentials).status_code == 201
     token = client.post("/auth/login", json=credentials).json()["access_token"]
     headers = {"Authorization": f"Bearer {token}"}
